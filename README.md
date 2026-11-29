@@ -7,21 +7,20 @@ A curated list of custom firmware for music gear, plus software mods, tools and 
 <!-- latest-additions:start -->
 Added on 2026-11-29:
 
-- [bstp_firmware_explore](https://github.com/angellinares/bstp_firmware_explore) - [Arturia › BeatStep and BeatStep Pro](#beatstep-and-beatstep-pro)
-- [Telegram 101 by Big Beat Studio](https://github.com/TexasRADIO/telegram-101-fm1-firmware) - [M-VAVE › FM-1](#fm-1)
-- [retrack-tracker](https://github.com/math0ne/retrack-tracker) - [Polyend › Polyend Tracker](#polyend-tracker)
-- [track3r-os](https://github.com/trak3r-os/track3r-os) - [Polyend › Polyend Tracker](#polyend-tracker)
-- [opentracker-fw](https://opentracker-fw.github.io/) - [Polyend › Polyend Tracker](#polyend-tracker)
-- [o3-303](https://github.com/trak3r-os/o3-303) - [Polyend › Polyend Tracker](#polyend-tracker)
-- [polyend-tracker-doom](https://github.com/sandlbn/polyend-tracker-doom) - [Polyend › Polyend Tracker](#polyend-tracker)
-- [tracker-ff](https://github.com/sbialy/tracker-ff) - [Polyend › Polyend Tracker](#polyend-tracker)
-- [opentracker-synths](https://github.com/opentracker-fw/opentracker-synths) - [Polyend › Polyend Tracker](#polyend-tracker)
-- [opentracker-fx](https://github.com/opentracker-fw/opentracker-fx) - [Polyend › Polyend Tracker](#polyend-tracker)
-- [tracker-ce-mods](https://github.com/simoianni/tracker-ce-mods) - [Polyend › Polyend Tracker](#polyend-tracker)
-- [polyend-tracker-re](https://github.com/sandlbn/polyend-tracker-re) - [Polyend › Polyend Tracker](#polyend-tracker)
-- [tracker-ce](https://github.com/P-N-E-M/tracker-ce) - [Polyend › Polyend Tracker +](#polyend-tracker-)
-- [Modular-Trackular](https://github.com/FatRodzianko/Modular-Trackular) - [Polyend › Polyend Tracker +](#polyend-tracker-)
-- [psygoo](https://psygoo.github.io/TrackerPlus-CT-Web/) - [Polyend › Polyend Tracker +](#polyend-tracker-)
+- [BeatStep Pro custom firmware](https://github.com/angellinares/bstp_firmware_explore) - [Arturia › BeatStep and BeatStep Pro](#beatstep-and-beatstep-pro)
+- [Big Beat Studio Telegram 101](https://github.com/TexasRADIO/telegram-101-fm1-firmware) - [M-VAVE › FM-1](#fm-1)
+- [tracker-ce-mods](https://github.com/simoianni/tracker-ce-mods) - [Polyend](#polyend)
+- [OpenTracker](https://github.com/sandlbn/polyend-tracker-re) - [Polyend › Tracker](#tracker)
+- [track3r-os](https://github.com/trak3r-os/track3r-os) - [Polyend › Tracker](#tracker)
+- [Retrack](https://github.com/math0ne/retrack-tracker) - [Polyend › Tracker](#tracker)
+- [tracker-ff](https://github.com/sbialy/tracker-ff) - [Polyend › Tracker](#tracker)
+- [o3-303](https://github.com/trak3r-os/o3-303) - [Polyend › Tracker](#tracker)
+- [DOOM for the Polyend Tracker](https://github.com/sandlbn/polyend-tracker-doom) - [Polyend › Tracker](#tracker)
+- [opentracker-synths](https://github.com/opentracker-fw/opentracker-synths) - [Polyend › Tracker](#tracker)
+- [opentracker-fx](https://github.com/opentracker-fw/opentracker-fx) - [Polyend › Tracker](#tracker)
+- [PNEM CE](https://github.com/P-N-E-M/tracker-ce) - [Polyend › Tracker+](#tracker-1)
+- [Modular-Trackular](https://github.com/FatRodzianko/Modular-Trackular) - [Polyend › Tracker+](#tracker-1)
+- [Tracker+ Conditional Trigs](https://psygoo.github.io/TrackerPlus-CT-Web/) - [Polyend › Tracker+](#tracker-1)
 
 Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 <!-- latest-additions:end -->
@@ -80,8 +79,9 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
   - [Circuit Tracks](#circuit-tracks)
   - [Launchpad](#launchpad)
 - [Polyend](#polyend)
-  - [Polyend Tracker](#polyend-tracker)
-  - [Polyend Tracker +](#polyend-tracker-)
+  - [Play](#play)
+  - [Tracker](#tracker)
+  - [Tracker+](#tracker-1)
 - [Roland](#roland)
   - [AIRA Compact](#aira-compact)
   - [AIRA Modular](#aira-modular)
@@ -213,8 +213,8 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 
 ### BeatStep and BeatStep Pro
 
+- [BeatStep Pro custom firmware](https://github.com/angellinares/bstp_firmware_explore) - Browser patcher that adds step chance, conditions and ratchets to your own copy of the 2.0.1.6 update.
 - [beatstep-cli](https://github.com/konsumer/beatstep-cli) - Control the BeatStep over SysEx.
-- [bstp_firmware_explore](https://github.com/angellinares/bstp_firmware_explore) - A repository to explore the bstp firmware.
 - [beatstep-pro-handler](https://github.com/jamisonx-dev/beatstep-pro-handler) - Read and write every BeatStep Pro setting over SysEx.
 - [beatstep-analysis](https://github.com/konsumer/beatstep-analysis) - Early work toward custom BeatStep firmware.
 
@@ -427,7 +427,6 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 - [Big Beat Studio BB1](https://github.com/TexasRADIO/bb1-firmware) - Felucca-based rhythm firmware with two drum layers, acid bass, echo, spring reverb and a song arranger.
 - [Big Beat Studio BB-BOB](https://thebigbeat.app/bb-bob/about/) (external) - Replacement FM-1 firmware with a Western swing tune generator and live controls for steel solos, fills and section changes.
 - [Compás](https://thebigbeat.app/compas/) (external) - FM-1 rhythm section for cumbia, salsa, merengue and bolero, with live section cues and TR-727 percussion.
-- [Telegram 101 by Big Beat Studio](https://github.com/TexasRADIO/telegram-101-fm1-firmware) - A 101-style lead, Dillo acid bass, synthesized 808 drums, Band arrangements and one-bar knob-motion recording for the FM-1. Build 857, with a [browser installer](https://thebigbeat.app/fm1/telegram-101/install/) and [player guide](https://thebigbeat.app/fm1/telegram-101/). GPL-3.0-only.
 - [Baud Girl FM-1+VA](https://baudgirl.com/work/FM-1+VA) (external) - Virtual analog engine with four knobs on every screen.
 - [Groove OS](https://www.groove-os.com/) (external) - Eight-track groovebox with effects on every track. Paid.
 - [X0X](https://github.com/charlesvestal/fm1-x0x) - 909, 808 and two 303s with a breakbeat generator and song mode.
@@ -450,6 +449,7 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 - [h1](https://github.com/jakehandy/h1) - Sixteen instruments with animated screens, from lo-fi keys and FM to drum kits, with a loop recorder, step sequencer, arpeggiator, and USB audio and MIDI.
 - [fm1-base](https://github.com/charlesvestal/fm1-base) - Framework and template for new firmwares, with Bluetooth MIDI, WiFi, USB audio, a host simulator and a browser emulator. Beta.
 - [RemoteFM1](https://github.com/Quixotic7/RemoteFM1) - Turns the FM-1 into a panel for firmwares that run on a computer, phone or browser, so you can switch firmwares without reflashing.
+- [Big Beat Studio Telegram 101](https://github.com/TexasRADIO/telegram-101-fm1-firmware) - 101-style lead, acid bass and an 808 drum machine, played together in Band arrangements, with knob-motion recording and a browser installer.
 - [fm1-firmware-patcher](https://github.com/czietz/fm1-firmware-patcher) - Patch the stock firmware.
 - [fm1-custom-fw](https://github.com/aroum/fm1-custom-fw) - SysEx docs and a flasher.
 - [fm1-browser-simulator](https://github.com/jakehandy/fm1-browser-simulator) - Run any FM-1 firmware built as an .rfm1 file in the browser, with the screen, sound, keys, encoders and lights.
@@ -479,7 +479,7 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 - [Mewcoder](https://github.com/MiloMeowzers/mewcoder-smk37/tree/mewcoder) - SLOOP with a 20-channel vocoder after the Sennheiser VSM201, two routed USB audio inputs and a per-track beat repeat, released for the Elite.
 - [Mewcoder + Harmoniser](https://github.com/MiloMeowzers/mewcoder-smk37/tree/harmoniser) - Mewcoder with a three-voice harmoniser after the Eventide H949 and a harmony lane on each track, each on its own USB stem.
 - [SLOOP SMK-37](https://github.com/MiloMeowzers/mewcoder-smk37) - SLOOP with six USB audio stems to the DAW and punch-in effects on every stem.
-- [BB-37 Telegram 101 by Big Beat Studio](https://github.com/TexasRADIO/smk37-elite-firmware) - A 101-style lead, Dillo acid bass, synthesized 808 drums, Band arrangements and one-bar knob-motion recording for SMK-37 Elite, Pro and MKE-P37. Tap BT and a pad to switch instruments. On Elite, Band also cues 727 and LATIN percussion on the next downbeat. The [browser installer](https://thebigbeat.app/elite/telegram-101/install/) selects the matching model package. GPL-3.0-only. [Current release](https://github.com/TexasRADIO/smk37-elite-firmware/releases/latest).
+- [Big Beat Studio BB-37 Telegram 101](https://github.com/TexasRADIO/smk37-elite-firmware) - 101-style lead, acid bass and 808 drums, played together in Band arrangements, with knob-motion recording and a browser installer that picks the package for your model.
 - [fm1-to-smk37](https://github.com/genkigenki/fm1-to-smk37) - Guide and tools to port FM-1 firmwares to the SMK-37, and back.
 
 ## Making Sound Machines
@@ -524,29 +524,32 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 
 ## Polyend
 
-- [play-files](https://github.com/AlexCharlton/play-files) - Parse Polyend Play projects in Rust.
-
-### Polyend Tracker
-
 - [tracker-ce](https://github.com/polyend/tracker-ce) - Official open source Community Edition firmware for all Tracker models.
-- [retrack-tracker](https://github.com/math0ne/retrack-tracker) - From-scratch 4-track looper firmware for the original Polyend Tracker.
-- [track3r-os](https://github.com/trak3r-os/track3r-os) - Unofficial community firmware for the Polyend Tracker.
-- [opentracker-fw](https://opentracker-fw.github.io/) (external) - Custom firmware featuring 17 synth engines that load dynamically from the SD card.
-- [o3-303](https://github.com/trak3r-os/o3-303) - Alternate firmware with a 303-style synth voice, pad step sequencer, and performance screen.
-- [polyend-tracker-doom](https://github.com/sandlbn/polyend-tracker-doom) - Doom port for the Polyend Tracker.
-- [tracker-ff](https://github.com/sbialy/tracker-ff) - Unofficial community firmware for the original Polyend Tracker.
-- [opentracker-synths](https://github.com/opentracker-fw/opentracker-synths) - Synth engine modules for OpenTracker 3.
-- [opentracker-fx](https://github.com/opentracker-fw/opentracker-fx) - Effect modules for OpenTracker 3.
+- [tracker-ce-mods](https://github.com/simoianni/tracker-ce-mods) - Polymeter, rotate, new chance conditions, live fill, song repeats and per-track MIDI in, on top of the Community Edition. Tracker, Tracker+ and Tracker Mini.
 - [tracker-lib](https://github.com/polyend/tracker-lib) - Official library for Tracker project and instrument files.
 - [pti-tools](https://github.com/jaap3/pti-tools) - Build sliced Tracker instruments from samples.
-- [tracker-ce-mods](https://github.com/simoianni/tracker-ce-mods) - Mods for the Polyend Tracker built on Community Edition firmware.
-- [polyend-tracker-re](https://github.com/sandlbn/polyend-tracker-re) - Reverse engineering, documentation, and experimental firmware development for the original Polyend Tracker.
+
+### Play
+
+- [play-files](https://github.com/AlexCharlton/play-files) - Parse Polyend Play projects in Rust.
+
+### Tracker
+
+- [OpenTracker](https://github.com/sandlbn/polyend-tracker-re) - Clean-room replacement firmware with up to eighteen synth engines, most loaded from the SD card when a song uses them.
+- [track3r-os](https://github.com/trak3r-os/track3r-os) - Replacement OS written from scratch, with a record screen and loop recorder, that still opens projects from the stock firmware.
+- [Retrack](https://github.com/math0ne/retrack-tracker) - Four-track looper firmware with overdub, punch-in, undo and redo. Very beta.
+- [tracker-ff](https://github.com/sbialy/tracker-ff) - Community Edition fork that brings synth engines, synth plug-ins and polyphony to the original Tracker.
+- [o3-303](https://github.com/trak3r-os/o3-303) - Acid bass firmware: a 303-style voice, a step sequencer on the pads and a performance screen.
+- [DOOM for the Polyend Tracker](https://github.com/sandlbn/polyend-tracker-doom) - Doom as its own firmware, with the music sent out as MIDI. Bring your own game data.
+- [opentracker-synths](https://github.com/opentracker-fw/opentracker-synths) - Synth engine modules for OpenTracker 3.
+- [opentracker-fx](https://github.com/opentracker-fw/opentracker-fx) - Master effect modules for OpenTracker 3: chorus, tape, drive, lo-fi and echo.
 - [RETracker](https://github.com/patois/RETracker) - Reverse engineering framework that patches the Tracker firmware.
 
-### Polyend Tracker +
-- [tracker-ce](https://github.com/P-N-E-M/tracker-ce) - Unofficial firmware for the Polyend Tracker+, built on Polyend's Tracker Community Edition.
-- [Modular-Trackular](https://github.com/FatRodzianko/Modular-Trackular) - Firmware mods for Tracker+.
-- [psygoo](https://psygoo.github.io/TrackerPlus-CT-Web/) (external) - Tracker+ Conditional Trigs + Slice Weighted Random.
+### Tracker+
+
+- [PNEM CE](https://github.com/P-N-E-M/tracker-ce) - Community Edition fork with a few workflow features.
+- [Modular-Trackular](https://github.com/FatRodzianko/Modular-Trackular) - Mods applied as patches to your own copy of stock firmware 1.2.0, with reverse engineering notes.
+- [Tracker+ Conditional Trigs](https://psygoo.github.io/TrackerPlus-CT-Web/) (external) - Browser builder for firmware with conditional trigs and weighted random slice playback.
 
 ## Roland
 

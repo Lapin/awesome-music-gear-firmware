@@ -6,32 +6,29 @@ Every entry added, removed, moved or reworded in the list, newest first. This fi
 
 ### Added
 
-- [bstp_firmware_explore](https://github.com/angellinares/bstp_firmware_explore) - A repository to explore the bstp firmware. (Arturia > BeatStep and BeatStep Pro)
-- [Telegram 101 by Big Beat Studio](https://github.com/TexasRADIO/telegram-101-fm1-firmware) - A 101-style lead, Dillo acid bass, synthesized 808 drums, Band arrangements and one-bar knob-motion recording for the FM-1. Build 857, with a [browser installer](https://thebigbeat.app/fm1/telegram-101/install/) and [player guide](https://thebigbeat.app/fm1/telegram-101/). GPL-3.0-only. (M-VAVE > FM-1)
-- [retrack-tracker](https://github.com/math0ne/retrack-tracker) - From-scratch 4-track looper firmware for the original Polyend Tracker. (Polyend > Polyend Tracker)
-- [track3r-os](https://github.com/trak3r-os/track3r-os) - Unofficial community firmware for the Polyend Tracker. (Polyend > Polyend Tracker)
-- [opentracker-fw](https://opentracker-fw.github.io/) (external) - Custom firmware featuring 17 synth engines that load dynamically from the SD card. (Polyend > Polyend Tracker)
-- [o3-303](https://github.com/trak3r-os/o3-303) - Alternate firmware with a 303-style synth voice, pad step sequencer, and performance screen. (Polyend > Polyend Tracker)
-- [polyend-tracker-doom](https://github.com/sandlbn/polyend-tracker-doom) - Doom port for the Polyend Tracker. (Polyend > Polyend Tracker)
-- [tracker-ff](https://github.com/sbialy/tracker-ff) - Unofficial community firmware for the original Polyend Tracker. (Polyend > Polyend Tracker)
-- [opentracker-synths](https://github.com/opentracker-fw/opentracker-synths) - Synth engine modules for OpenTracker 3. (Polyend > Polyend Tracker)
-- [opentracker-fx](https://github.com/opentracker-fw/opentracker-fx) - Effect modules for OpenTracker 3. (Polyend > Polyend Tracker)
-- [tracker-ce-mods](https://github.com/simoianni/tracker-ce-mods) - Mods for the Polyend Tracker built on Community Edition firmware. (Polyend > Polyend Tracker)
-- [polyend-tracker-re](https://github.com/sandlbn/polyend-tracker-re) - Reverse engineering, documentation, and experimental firmware development for the original Polyend Tracker. (Polyend > Polyend Tracker)
-- [tracker-ce](https://github.com/P-N-E-M/tracker-ce) - Unofficial firmware for the Polyend Tracker+, built on Polyend's Tracker Community Edition. (Polyend > Polyend Tracker +)
-- [Modular-Trackular](https://github.com/FatRodzianko/Modular-Trackular) - Firmware mods for Tracker+. (Polyend > Polyend Tracker +)
-- [psygoo](https://psygoo.github.io/TrackerPlus-CT-Web/) (external) - Tracker+ Conditional Trigs + Slice Weighted Random. (Polyend > Polyend Tracker +)
+- [BeatStep Pro custom firmware](https://github.com/angellinares/bstp_firmware_explore) - Browser patcher that adds step chance, conditions and ratchets to your own copy of the 2.0.1.6 update. (Arturia > BeatStep and BeatStep Pro)
+- [Big Beat Studio Telegram 101](https://github.com/TexasRADIO/telegram-101-fm1-firmware) - 101-style lead, acid bass and an 808 drum machine, played together in Band arrangements, with knob-motion recording and a browser installer. (M-VAVE > FM-1)
+- [tracker-ce-mods](https://github.com/simoianni/tracker-ce-mods) - Polymeter, rotate, new chance conditions, live fill, song repeats and per-track MIDI in, on top of the Community Edition. Tracker, Tracker+ and Tracker Mini. (Polyend)
+- [OpenTracker](https://github.com/sandlbn/polyend-tracker-re) - Clean-room replacement firmware with up to eighteen synth engines, most loaded from the SD card when a song uses them. (Polyend > Tracker)
+- [track3r-os](https://github.com/trak3r-os/track3r-os) - Replacement OS written from scratch, with a record screen and loop recorder, that still opens projects from the stock firmware. (Polyend > Tracker)
+- [Retrack](https://github.com/math0ne/retrack-tracker) - Four-track looper firmware with overdub, punch-in, undo and redo. Very beta. (Polyend > Tracker)
+- [tracker-ff](https://github.com/sbialy/tracker-ff) - Community Edition fork that brings synth engines, synth plug-ins and polyphony to the original Tracker. (Polyend > Tracker)
+- [o3-303](https://github.com/trak3r-os/o3-303) - Acid bass firmware: a 303-style voice, a step sequencer on the pads and a performance screen. (Polyend > Tracker)
+- [DOOM for the Polyend Tracker](https://github.com/sandlbn/polyend-tracker-doom) - Doom as its own firmware, with the music sent out as MIDI. Bring your own game data. (Polyend > Tracker)
+- [opentracker-synths](https://github.com/opentracker-fw/opentracker-synths) - Synth engine modules for OpenTracker 3. (Polyend > Tracker)
+- [opentracker-fx](https://github.com/opentracker-fw/opentracker-fx) - Master effect modules for OpenTracker 3: chorus, tape, drive, lo-fi and echo. (Polyend > Tracker)
+- [PNEM CE](https://github.com/P-N-E-M/tracker-ce) - Community Edition fork with a few workflow features. (Polyend > Tracker+)
+- [Modular-Trackular](https://github.com/FatRodzianko/Modular-Trackular) - Mods applied as patches to your own copy of stock firmware 1.2.0, with reverse engineering notes. (Polyend > Tracker+)
+- [Tracker+ Conditional Trigs](https://psygoo.github.io/TrackerPlus-CT-Web/) (external) - Browser builder for firmware with conditional trigs and weighted random slice playback. (Polyend > Tracker+)
 
 ### Moved
 
-- [tracker-ce](https://github.com/polyend/tracker-ce) - Official open source Community Edition firmware for all Tracker models. (from Polyend to Polyend > Polyend Tracker)
-- [tracker-lib](https://github.com/polyend/tracker-lib) - Official library for Tracker project and instrument files. (from Polyend to Polyend > Polyend Tracker)
-- [pti-tools](https://github.com/jaap3/pti-tools) - Build sliced Tracker instruments from samples. (from Polyend to Polyend > Polyend Tracker)
-- [RETracker](https://github.com/patois/RETracker) - Reverse engineering framework that patches the Tracker firmware. (from Polyend to Polyend > Polyend Tracker)
+- [play-files](https://github.com/AlexCharlton/play-files) - Parse Polyend Play projects in Rust. (from Polyend to Polyend > Play)
+- [RETracker](https://github.com/patois/RETracker) - Reverse engineering framework that patches the Tracker firmware. (from Polyend to Polyend > Tracker)
 
 ### Changed
 
-- [BB-37 Telegram 101 by Big Beat Studio](https://github.com/TexasRADIO/smk37-elite-firmware) - A 101-style lead, Dillo acid bass, synthesized 808 drums, Band arrangements and one-bar knob-motion recording for SMK-37 Elite, Pro and MKE-P37. Tap BT and a pad to switch instruments. On Elite, Band also cues 727 and LATIN percussion on the next downbeat. The [browser installer](https://thebigbeat.app/elite/telegram-101/install/) selects the matching model package. GPL-3.0-only. [Current release](https://github.com/TexasRADIO/smk37-elite-firmware/releases/latest). (M-VAVE > SMK-37)
+- [Big Beat Studio BB-37 Telegram 101](https://github.com/TexasRADIO/smk37-elite-firmware) - 101-style lead, acid bass and 808 drums, played together in Band arrangements, with knob-motion recording and a browser installer that picks the package for your model. (M-VAVE > SMK-37)
 
 ## 2026-11-23
 
