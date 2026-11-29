@@ -2,6 +2,16 @@
 
 Every entry added, removed, moved or reworded in the list, newest first. This file is generated from the history of `README.md`, so don't edit it by hand.
 
+## 2026-11-29
+
+### Added
+
+- [Telegram 101 by Big Beat Studio](https://github.com/TexasRADIO/telegram-101-fm1-firmware) - A 101-style lead, Dillo acid bass, synthesized 808 drums, Band arrangements and one-bar knob-motion recording for the FM-1. Build 857, with a [browser installer](https://thebigbeat.app/fm1/telegram-101/install/) and [player guide](https://thebigbeat.app/fm1/telegram-101/). GPL-3.0-only. (M-VAVE > FM-1)
+
+### Changed
+
+- [BB-37 Telegram 101 by Big Beat Studio](https://github.com/TexasRADIO/smk37-elite-firmware) - A 101-style lead, Dillo acid bass, synthesized 808 drums, Band arrangements and one-bar knob-motion recording for SMK-37 Elite, Pro and MKE-P37. Tap BT and a pad to switch instruments. On Elite, Band also cues 727 and LATIN percussion on the next downbeat. The [browser installer](https://thebigbeat.app/elite/telegram-101/install/) selects the matching model package. GPL-3.0-only. [Current release](https://github.com/TexasRADIO/smk37-elite-firmware/releases/latest). (M-VAVE > SMK-37)
+
 ## 2026-11-23
 
 ### Added

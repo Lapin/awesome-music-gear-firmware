@@ -5,14 +5,9 @@ A curated list of custom firmware for music gear, plus software mods, tools and 
 ## Latest additions
 
 <!-- latest-additions:start -->
-Added on 2026-11-23:
+Added on 2026-11-29:
 
-- [h1](https://github.com/jakehandy/h1) - [M-VAVE › FM-1](#fm-1)
-- [fm1-base](https://github.com/charlesvestal/fm1-base) - [M-VAVE › FM-1](#fm-1)
-- [RemoteFM1](https://github.com/Quixotic7/RemoteFM1) - [M-VAVE › FM-1](#fm-1)
-- [fm1-browser-simulator](https://github.com/jakehandy/fm1-browser-simulator) - [M-VAVE › FM-1](#fm-1)
-- [FM1VST](https://github.com/Quixotic7/FM1VST) - [M-VAVE › FM-1](#fm-1)
-- [Mewcoder + Harmoniser](https://github.com/MiloMeowzers/mewcoder-smk37/tree/harmoniser) - [M-VAVE › SMK-37](#smk-37)
+- [Telegram 101 by Big Beat Studio](https://github.com/TexasRADIO/telegram-101-fm1-firmware) - [M-VAVE › FM-1](#fm-1)
 
 Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 <!-- latest-additions:end -->
