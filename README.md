@@ -7,7 +7,21 @@ A curated list of custom firmware for music gear, plus software mods, tools and 
 <!-- latest-additions:start -->
 Added on 2026-11-29:
 
+- [bstp_firmware_explore](https://github.com/angellinares/bstp_firmware_explore) - [Arturia › BeatStep and BeatStep Pro](#beatstep-and-beatstep-pro)
 - [Telegram 101 by Big Beat Studio](https://github.com/TexasRADIO/telegram-101-fm1-firmware) - [M-VAVE › FM-1](#fm-1)
+- [retrack-tracker](https://github.com/math0ne/retrack-tracker) - [Polyend › Polyend Tracker](#polyend-tracker)
+- [track3r-os](https://github.com/trak3r-os/track3r-os) - [Polyend › Polyend Tracker](#polyend-tracker)
+- [opentracker-fw](https://opentracker-fw.github.io/) - [Polyend › Polyend Tracker](#polyend-tracker)
+- [o3-303](https://github.com/trak3r-os/o3-303) - [Polyend › Polyend Tracker](#polyend-tracker)
+- [polyend-tracker-doom](https://github.com/sandlbn/polyend-tracker-doom) - [Polyend › Polyend Tracker](#polyend-tracker)
+- [tracker-ff](https://github.com/sbialy/tracker-ff) - [Polyend › Polyend Tracker](#polyend-tracker)
+- [opentracker-synths](https://github.com/opentracker-fw/opentracker-synths) - [Polyend › Polyend Tracker](#polyend-tracker)
+- [opentracker-fx](https://github.com/opentracker-fw/opentracker-fx) - [Polyend › Polyend Tracker](#polyend-tracker)
+- [tracker-ce-mods](https://github.com/simoianni/tracker-ce-mods) - [Polyend › Polyend Tracker](#polyend-tracker)
+- [polyend-tracker-re](https://github.com/sandlbn/polyend-tracker-re) - [Polyend › Polyend Tracker](#polyend-tracker)
+- [tracker-ce](https://github.com/P-N-E-M/tracker-ce) - [Polyend › Polyend Tracker +](#polyend-tracker-)
+- [Modular-Trackular](https://github.com/FatRodzianko/Modular-Trackular) - [Polyend › Polyend Tracker +](#polyend-tracker-)
+- [psygoo](https://psygoo.github.io/TrackerPlus-CT-Web/) - [Polyend › Polyend Tracker +](#polyend-tracker-)
 
 Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 <!-- latest-additions:end -->

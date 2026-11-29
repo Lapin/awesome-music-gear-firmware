@@ -6,7 +6,28 @@ Every entry added, removed, moved or reworded in the list, newest first. This fi
 
 ### Added
 
+- [bstp_firmware_explore](https://github.com/angellinares/bstp_firmware_explore) - A repository to explore the bstp firmware. (Arturia > BeatStep and BeatStep Pro)
 - [Telegram 101 by Big Beat Studio](https://github.com/TexasRADIO/telegram-101-fm1-firmware) - A 101-style lead, Dillo acid bass, synthesized 808 drums, Band arrangements and one-bar knob-motion recording for the FM-1. Build 857, with a [browser installer](https://thebigbeat.app/fm1/telegram-101/install/) and [player guide](https://thebigbeat.app/fm1/telegram-101/). GPL-3.0-only. (M-VAVE > FM-1)
+- [retrack-tracker](https://github.com/math0ne/retrack-tracker) - From-scratch 4-track looper firmware for the original Polyend Tracker. (Polyend > Polyend Tracker)
+- [track3r-os](https://github.com/trak3r-os/track3r-os) - Unofficial community firmware for the Polyend Tracker. (Polyend > Polyend Tracker)
+- [opentracker-fw](https://opentracker-fw.github.io/) (external) - Custom firmware featuring 17 synth engines that load dynamically from the SD card. (Polyend > Polyend Tracker)
+- [o3-303](https://github.com/trak3r-os/o3-303) - Alternate firmware with a 303-style synth voice, pad step sequencer, and performance screen. (Polyend > Polyend Tracker)
+- [polyend-tracker-doom](https://github.com/sandlbn/polyend-tracker-doom) - Doom port for the Polyend Tracker. (Polyend > Polyend Tracker)
+- [tracker-ff](https://github.com/sbialy/tracker-ff) - Unofficial community firmware for the original Polyend Tracker. (Polyend > Polyend Tracker)
+- [opentracker-synths](https://github.com/opentracker-fw/opentracker-synths) - Synth engine modules for OpenTracker 3. (Polyend > Polyend Tracker)
+- [opentracker-fx](https://github.com/opentracker-fw/opentracker-fx) - Effect modules for OpenTracker 3. (Polyend > Polyend Tracker)
+- [tracker-ce-mods](https://github.com/simoianni/tracker-ce-mods) - Mods for the Polyend Tracker built on Community Edition firmware. (Polyend > Polyend Tracker)
+- [polyend-tracker-re](https://github.com/sandlbn/polyend-tracker-re) - Reverse engineering, documentation, and experimental firmware development for the original Polyend Tracker. (Polyend > Polyend Tracker)
+- [tracker-ce](https://github.com/P-N-E-M/tracker-ce) - Unofficial firmware for the Polyend Tracker+, built on Polyend's Tracker Community Edition. (Polyend > Polyend Tracker +)
+- [Modular-Trackular](https://github.com/FatRodzianko/Modular-Trackular) - Firmware mods for Tracker+. (Polyend > Polyend Tracker +)
+- [psygoo](https://psygoo.github.io/TrackerPlus-CT-Web/) (external) - Tracker+ Conditional Trigs + Slice Weighted Random. (Polyend > Polyend Tracker +)
+
+### Moved
+
+- [tracker-ce](https://github.com/polyend/tracker-ce) - Official open source Community Edition firmware for all Tracker models. (from Polyend to Polyend > Polyend Tracker)
+- [tracker-lib](https://github.com/polyend/tracker-lib) - Official library for Tracker project and instrument files. (from Polyend to Polyend > Polyend Tracker)
+- [pti-tools](https://github.com/jaap3/pti-tools) - Build sliced Tracker instruments from samples. (from Polyend to Polyend > Polyend Tracker)
+- [RETracker](https://github.com/patois/RETracker) - Reverse engineering framework that patches the Tracker firmware. (from Polyend to Polyend > Polyend Tracker)
 
 ### Changed
 
