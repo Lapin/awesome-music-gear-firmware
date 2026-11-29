@@ -20,6 +20,7 @@ Every entry added, removed, moved or reworded in the list, newest first. This fi
 - [PNEM CE](https://github.com/P-N-E-M/tracker-ce) - Community Edition fork with a few workflow features. (Polyend > Tracker+)
 - [Modular-Trackular](https://github.com/FatRodzianko/Modular-Trackular) - Mods applied as patches to your own copy of stock firmware 1.2.0, with reverse engineering notes. (Polyend > Tracker+)
 - [Tracker+ Conditional Trigs](https://psygoo.github.io/TrackerPlus-CT-Web/) (external) - Browser builder for firmware with conditional trigs and weighted random slice playback. (Polyend > Tracker+)
+- [open-field](https://github.com/LaP0573/open-field) - Mod loader for the OP-1 Field on OS 1.7.3: a browser page adds it to your own unit's firmware, and each feature is a pack file you copy onto the unit. (Teenage Engineering > OP-1 and OP-1 Field)
 
 ### Moved
 

@@ -21,6 +21,7 @@ Added on 2026-11-29:
 - [PNEM CE](https://github.com/P-N-E-M/tracker-ce) - [Polyend › Tracker+](#tracker-1)
 - [Modular-Trackular](https://github.com/FatRodzianko/Modular-Trackular) - [Polyend › Tracker+](#tracker-1)
 - [Tracker+ Conditional Trigs](https://psygoo.github.io/TrackerPlus-CT-Web/) - [Polyend › Tracker+](#tracker-1)
+- [open-field](https://github.com/LaP0573/open-field) - [Teenage Engineering › OP-1 and OP-1 Field](#op-1-and-op-1-field)
 
 Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 <!-- latest-additions:end -->
