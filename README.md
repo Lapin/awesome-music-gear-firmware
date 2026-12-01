@@ -605,6 +605,7 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 
 - [TRGR8](https://trgr8.gearup.app/) (external) - Custom firmware for the Roland TR-8: dual boot with stock Roland v1.61, onboard sampling, TR-707/727 banks, parameter locks, multitrack USB audio, and a desktop Librarian.
 - [tr8-re](https://yo1frenchtoast.github.io/tr8-re/) (external) - Browser-based firmware patcher for the Roland TR-8.
+- [tr8-samples](https://github.com/andrdobr666/tr8-samples) - Play your own WAV files from extra or replacement tones on the Roland TR-8 (system v1.61).
 
 ## Rossum Electro-Music
 
