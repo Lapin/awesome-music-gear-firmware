@@ -94,6 +94,7 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 - [Rossum Electro-Music](#rossum-electro-music)
   - [SP-1200](#sp-1200)
 - [Sequential](#sequential)
+- [Sonicware](#sonicware)
 - [Synthstrom](#synthstrom)
 - [Teenage Engineering](#teenage-engineering)
   - [EP-133 K.O. II](#ep-133-ko-ii)
@@ -609,6 +610,13 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 ## Sequential
 
 - [PX-RE](https://github.com/water-feature/PX-RE) - Patcher for the official OS with bug fixes and sample window changes, plus a larger SSD guide. Prophet X.
+
+## Sonicware
+
+- [Enaga](https://github.com/seawaffle/enaga) - Custom firmware framework for the Smpltrek platform (SmplTrek, Lofi12 XT, CyDrums).
+- [STRATA](https://github.com/Devko/STRATA) - 8-track groovebox built on Enaga. Synth and sample engines, step sequencer with parameter locks and trig conditions, and live performance tools.
+- [cydrums-multitrack](https://github.com/victorvillena/cydrums-multitrack) - Patcher that adds multitrack USB audio to CyDrums.
+- [smpltrek-re](https://github.com/seawaffle/smpltrek-re) - Reverse engineering of the SmplTrek, Lofi-12 XT and CyDrums, with a crossflash tool, symbol files and a board emulator.
 
 ## Synthstrom
 
