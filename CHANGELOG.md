@@ -6,9 +6,12 @@ Every entry added, removed, moved or reworded in the list, newest first. This fi
 
 ### Added
 
-- [TRGR8](https://trgr8.gearup.app/) (external) - Custom firmware for the Roland TR-8: dual boot with stock Roland v1.61, onboard sampling, TR-707/727 banks, parameter locks, multitrack USB audio, and a desktop Librarian. (Roland > TR-8)
-- [tr8-re](https://yo1frenchtoast.github.io/tr8-re/) (external) - Browser-based firmware patcher for the Roland TR-8. (Roland > TR-8)
-- [tr8-samples](https://github.com/andrdobr666/tr8-samples) - Play your own WAV files from extra or replacement tones on the Roland TR-8 (system v1.61). (Roland > TR-8)
+- [az0x-open-source](https://github.com/inmusic-software/az0x-open-source) - Official GPL sources: patched kernel and libraries for MPC, Force and Engine OS units. Useful for matching toolchains. (Akai > MPC Live, One, X, Key and Force)
+- [Multitone](https://github.com/w0ts/multitone) - Multi-boot kernel built from your own OS 1.12: starts other firmwares from the +Drive, with fallback and a shared data format. (Elektron > Digitone II)
+- [morphagene-mods](https://github.com/briskcat/morphagene-mods) - Browser patcher for your own Morphagene mg204 firmware: tape overdub and feedback, scale-locked Varispeed, Turing mode and SD card updates. (Make Noise)
+- [morphagene-patcher](https://github.com/vwal/morphagene-patcher) - Extends morphagene-mods with wider Varispeed, Gene density control, Morph Loop and settings reload without stopping playback. (Make Noise)
+- [tr8-re](https://github.com/yo1frenchtoast/tr8-re) - Reverse engineering and browser patcher for v1.61: motion recording, per-instrument length and bar chain. (Roland > TR-8)
+- [tr8-samples](https://github.com/andrdobr666/tr8-samples) - Play your own WAV files as extra or replacement tones. System v1.61. (Roland > TR-8)
 - [Enaga](https://github.com/seawaffle/enaga) - Custom firmware framework for the Smpltrek platform (SmplTrek, Lofi12 XT, CyDrums). (Sonicware)
 - [STRATA](https://github.com/Devko/STRATA) - 8-track groovebox built on Enaga. Synth and sample engines, step sequencer with parameter locks and trig conditions, and live performance tools. (Sonicware)
 - [cydrums-multitrack](https://github.com/victorvillena/cydrums-multitrack) - Patcher that adds multitrack USB audio to CyDrums. (Sonicware)
