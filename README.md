@@ -7,6 +7,9 @@ A curated list of custom firmware for music gear, plus software mods, tools and 
 <!-- latest-additions:start -->
 Added on 2026-12-07:
 
+- [TRGR8](https://trgr8.gearup.app/) - [Roland › TR-8](#tr-8)
+- [tr8-re](https://yo1frenchtoast.github.io/tr8-re/) - [Roland › TR-8](#tr-8)
+- [tr8-samples](https://github.com/andrdobr666/tr8-samples) - [Roland › TR-8](#tr-8)
 - [Enaga](https://github.com/seawaffle/enaga) - [Sonicware](#sonicware)
 - [STRATA](https://github.com/Devko/STRATA) - [Sonicware](#sonicware)
 - [cydrums-multitrack](https://github.com/victorvillena/cydrums-multitrack) - [Sonicware](#sonicware)
