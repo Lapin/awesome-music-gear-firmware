@@ -80,6 +80,7 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
   - [SP-404, SP-404SX and SP-404A](#sp-404-sp-404sx-and-sp-404a)
   - [SP-404MKII](#sp-404mkii)
   - [TR-8S](#tr-8s)
+  - [TR-8](#tr-8)
 - [Rossum Electro-Music](#rossum-electro-music)
   - [SP-1200](#sp-1200)
 - [Sequential](#sequential)
@@ -589,6 +590,12 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 
 - [TR-8S-SysEx](https://github.com/compuphonic/TR-8S-SysEx) - SysEx reverse engineering notes.
 - [tr8s-studio](https://github.com/ideaCompany/tr8s-studio) - Live studio built on that SysEx.
+
+### TR-8
+
+- [TRGR8](https://trgr8.gearup.app/) (external) - Custom firmware for the Roland TR-8: dual boot with stock Roland v1.61, onboard sampling, TR-707/727 banks, parameter locks, multitrack USB audio, and a desktop Librarian.
+- [tr8-re](https://yo1frenchtoast.github.io/tr8-re/) (external) - Browser-based firmware patcher for the Roland TR-8.
+- [tr8-samples](https://github.com/andrdobr666/tr8-samples) - Play your own WAV files from extra or replacement tones on the Roland TR-8 (system v1.61).
 
 ## Rossum Electro-Music
 
