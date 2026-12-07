@@ -63,6 +63,7 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
   - [FM-1](#fm-1)
   - [Pocket AMP](#pocket-amp)
   - [SMK-37](#smk-37)
+- [Make Noise](#make-noise)
 - [Making Sound Machines](#making-sound-machines)
 - [Modal Electronics](#modal-electronics)
 - [Moog](#moog)
@@ -174,6 +175,7 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 - [Force Link Audio](https://github.com/macdigi/force-link-audio) - Stream Force audio over the network as a Link Audio channel.
 - [MPCProjectManager](https://github.com/frankvonwelt/MPCProjectManager) - Project file manager.
 - [Forcemodding](https://github.com/steven-law/Forcemodding) - How to cross-compile your own apps for the Force.
+- [az0x-open-source](https://github.com/inmusic-software/az0x-open-source) - Official GPL sources: patched kernel and libraries for MPC, Force and Engine OS units. Useful for matching toolchains.
 - [MPC-One-Control-Mode-MIDI-Protocol](https://github.com/bcrowe306/MPC-One-Control-Mode-MIDI-Protocol) - Control mode MIDI protocol notes.
 
 ### MPC Sample
@@ -314,6 +316,7 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 
 ### Digitone II
 
+- [Multitone](https://github.com/w0ts/multitone) - Multi-boot kernel built from your own OS 1.12: starts other firmwares from the +Drive, with fallback and a shared data format.
 - [Overtone](https://github.com/complex-ping/overtone) - Patcher for OS 1.12: new machines (SOPHIE, MACHINEDRUM, LOOP, THRU), per-track inserts, GROOVE timing editor.
 - [dn2_firmware_explore](https://github.com/angellinares/dn2_firmware_explore) - OS mods such as a fourth LFO, new arp modes and LFO waves, applied in the browser, plus rebuild tools.
 - [dn2-cfw](https://github.com/naturarum/dn2-cfw) - Research and tools, with a flanger on the DSP.
@@ -476,6 +479,11 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 - [SLOOP SMK-37](https://github.com/MiloMeowzers/mewcoder-smk37) - SLOOP with six USB audio stems to the DAW and punch-in effects on every stem.
 - [Big Beat Studio BB-37 Telegram 101](https://github.com/TexasRADIO/smk37-elite-firmware) - 101-style lead, acid bass and 808 drums, played together in Band arrangements, with knob-motion recording and a browser installer that picks the package for your model.
 - [fm1-to-smk37](https://github.com/genkigenki/fm1-to-smk37) - Guide and tools to port FM-1 firmwares to the SMK-37, and back.
+
+## Make Noise
+
+- [morphagene-mods](https://github.com/briskcat/morphagene-mods) - Browser patcher for your own Morphagene mg204 firmware: tape overdub and feedback, scale-locked Varispeed, Turing mode and SD card updates.
+- [morphagene-patcher](https://github.com/vwal/morphagene-patcher) - Extends morphagene-mods with wider Varispeed, Gene density control, Morph Loop and settings reload without stopping playback.
 
 ## Making Sound Machines
 
