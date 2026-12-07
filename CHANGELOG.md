@@ -2,6 +2,15 @@
 
 Every entry added, removed, moved or reworded in the list, newest first. This file is generated from the history of `README.md`, so don't edit it by hand.
 
+## 2026-12-07
+
+### Added
+
+- [Enaga](https://github.com/seawaffle/enaga) - Custom firmware framework for the Smpltrek platform (SmplTrek, Lofi12 XT, CyDrums). (Sonicware)
+- [STRATA](https://github.com/Devko/STRATA) - 8-track groovebox built on Enaga. Synth and sample engines, step sequencer with parameter locks and trig conditions, and live performance tools. (Sonicware)
+- [cydrums-multitrack](https://github.com/victorvillena/cydrums-multitrack) - Patcher that adds multitrack USB audio to CyDrums. (Sonicware)
+- [smpltrek-re](https://github.com/seawaffle/smpltrek-re) - Reverse engineering of the SmplTrek, Lofi-12 XT and CyDrums, with a crossflash tool, symbol files and a board emulator. (Sonicware)
+
 ## 2026-11-29
 
 ### Added

@@ -5,23 +5,12 @@ A curated list of custom firmware for music gear, plus software mods, tools and 
 ## Latest additions
 
 <!-- latest-additions:start -->
-Added on 2026-11-29:
+Added on 2026-12-07:
 
-- [BeatStep Pro custom firmware](https://github.com/angellinares/bstp_firmware_explore) - [Arturia › BeatStep and BeatStep Pro](#beatstep-and-beatstep-pro)
-- [Big Beat Studio Telegram 101](https://github.com/TexasRADIO/telegram-101-fm1-firmware) - [M-VAVE › FM-1](#fm-1)
-- [tracker-ce-mods](https://github.com/simoianni/tracker-ce-mods) - [Polyend](#polyend)
-- [OpenTracker](https://github.com/sandlbn/polyend-tracker-re) - [Polyend › Tracker](#tracker)
-- [track3r-os](https://github.com/trak3r-os/track3r-os) - [Polyend › Tracker](#tracker)
-- [Retrack](https://github.com/math0ne/retrack-tracker) - [Polyend › Tracker](#tracker)
-- [tracker-ff](https://github.com/sbialy/tracker-ff) - [Polyend › Tracker](#tracker)
-- [o3-303](https://github.com/trak3r-os/o3-303) - [Polyend › Tracker](#tracker)
-- [DOOM for the Polyend Tracker](https://github.com/sandlbn/polyend-tracker-doom) - [Polyend › Tracker](#tracker)
-- [opentracker-synths](https://github.com/opentracker-fw/opentracker-synths) - [Polyend › Tracker](#tracker)
-- [opentracker-fx](https://github.com/opentracker-fw/opentracker-fx) - [Polyend › Tracker](#tracker)
-- [PNEM CE](https://github.com/P-N-E-M/tracker-ce) - [Polyend › Tracker+](#tracker-1)
-- [Modular-Trackular](https://github.com/FatRodzianko/Modular-Trackular) - [Polyend › Tracker+](#tracker-1)
-- [Tracker+ Conditional Trigs](https://psygoo.github.io/TrackerPlus-CT-Web/) - [Polyend › Tracker+](#tracker-1)
-- [open-field](https://github.com/LaP0573/open-field) - [Teenage Engineering › OP-1 and OP-1 Field](#op-1-and-op-1-field)
+- [Enaga](https://github.com/seawaffle/enaga) - [Sonicware](#sonicware)
+- [STRATA](https://github.com/Devko/STRATA) - [Sonicware](#sonicware)
+- [cydrums-multitrack](https://github.com/victorvillena/cydrums-multitrack) - [Sonicware](#sonicware)
+- [smpltrek-re](https://github.com/seawaffle/smpltrek-re) - [Sonicware](#sonicware)
 
 Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 <!-- latest-additions:end -->
