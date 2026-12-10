@@ -39,6 +39,7 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
   - [KeyStep and KeyStep Pro](#keystep-and-keystep-pro)
   - [MicroBrute and MiniBrute](#microbrute-and-minibrute)
   - [MicroFreak and MiniFreak](#microfreak-and-minifreak)
+  - [MiniLab 3](#minilab-3)
 - [Behringer](#behringer)
 - [Casio](#casio)
 - [Critter & Guitari](#critter--guitari)
@@ -238,6 +239,11 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 - [managefreak](https://github.com/GiovanniBitbyBit/managefreak) - Preset manager.
 - [minifreak_sample_conv](https://github.com/mtizim/minifreak_sample_conv) - Load your own samples on the MiniFreak.
 - [microfreak-reverse](https://github.com/francoisgeorgy/microfreak-reverse) - SysEx reverse engineering notes.
+
+### MiniLab 3
+
+- [OpenLab](https://github.com/akumanara/openlab-minilab3) - Replacement firmware with scale lock, one-finger chords and an arpeggiator. Hardware revision A only.
+- [The MiniLab Hub](https://github.com/vmax/theminilabhub) - Browser emulator that runs MiniLab 3 firmware images unmodified, with a catalog of firmwares to try and install. Hardware revision A only.
 
 ## Behringer
 
