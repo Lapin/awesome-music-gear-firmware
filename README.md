@@ -267,6 +267,7 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 - [elekloader](https://github.com/elekloader/elekloader) - Mod loader that builds a custom OS from your stock OS. Most current Elektron devices.
 - [elekloader Mod Shop](https://elekloader.github.io/shop/) (external) - Browser catalog that builds a custom OS from the mods you pick and your own stock OS file.
 - [Modwerk](https://github.com/repeat98/modwerk) - Module SDK and web builder for firmware mods, starting with the Octatrack.
+- [Modwerk Web Builder](https://modwerk.app) (external) - Browser builder that adds community modules to your own stock firmware. Octatrack, Digitakt, Digitakt II, Digitone, Analog Rytm, Analog Four and Model:Cycles.
 - [elektron-firmware-tool](https://github.com/mischa85/elektron-firmware-tool) - Inspect, verify and rebuild OS .syx containers.
 - [Elektroid](https://github.com/dagargo/elektroid) - Sample and SysEx manager for most Elektron devices.
 - [Overwitch](https://github.com/dagargo/overwitch) - Multitrack Overbridge audio on Linux.
