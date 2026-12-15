@@ -451,6 +451,8 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 - [fm1-base](https://github.com/charlesvestal/fm1-base) - Framework and template for new firmwares, with Bluetooth MIDI, WiFi, USB audio, a host simulator and a browser emulator. Beta.
 - [RemoteFM1](https://github.com/Quixotic7/RemoteFM1) - Turns the FM-1 into a panel for firmwares that run on a computer, phone or browser, so you can switch firmwares without reflashing.
 - [Big Beat Studio Telegram 101](https://github.com/TexasRADIO/telegram-101-fm1-firmware) - 101-style lead, acid bass and an 808 drum machine, played together in Band arrangements, with knob-motion recording and a browser installer.
+- [TATER for SLOOP 2.8.5](https://github.com/davydegravy/tater-sloop2) - Guides players from their first drum pattern to a complete song in 30 interactive lessons in English and French.
+- [TATER for CoralFlower 8.0.1](https://github.com/davydegravy/tater-coralflower-8.0.1-fm1) - Teaches chord playing on the FM-1 with 30 interactive CoralFlower Basics lessons in English and French.
 - [fm1-firmware-patcher](https://github.com/czietz/fm1-firmware-patcher) - Patch the stock firmware.
 - [fm1-custom-fw](https://github.com/aroum/fm1-custom-fw) - SysEx docs and a flasher.
 - [fm1-browser-simulator](https://github.com/jakehandy/fm1-browser-simulator) - Run any FM-1 firmware built as an .rfm1 file in the browser, with the screen, sound, keys, encoders and lights.
