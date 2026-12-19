@@ -34,6 +34,7 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
   - [MPC1000 and MPC2500](#mpc1000-and-mpc2500)
   - [MPC2000 and MPC2000XL](#mpc2000-and-mpc2000xl)
   - [MPC3000](#mpc3000)
+- [Alesis](#alesis)
 - [Arturia](#arturia)
   - [BeatStep and BeatStep Pro](#beatstep-and-beatstep-pro)
   - [KeyStep and KeyStep Pro](#keystep-and-keystep-pro)
@@ -54,6 +55,7 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
   - [Monomachine](#monomachine)
   - [Octatrack](#octatrack)
   - [Syntakt](#syntakt)
+- [E-mu](#e-mu)
 - [Erica Synths](#erica-synths)
   - [LXR-02](#lxr-02)
 - [Intellijel](#intellijel)
@@ -209,6 +211,10 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 
 - [MPC3K-VST](https://github.com/Tuth/MPC3K-VST) - MPC3000 emulator plugin that boots your own firmware.
 
+## Alesis
+
+- [SR-18 V2.07](https://github.com/jonnosan/jtx-undocumented-midi-details/blob/main/sr18/firmware-v2.07.md) - Unofficial firmware that adds a SysEx monitor (ping, peek, poke, call) to the stock V1.02 app, enabling reads of the whole device and reflash over MIDI; applied as a patch to your own image, with reverse-engineering notes. Tested on the SR-18; believed to work on the Akai XR20 but not yet tested.
+
 ## Arturia
 
 ### BeatStep and BeatStep Pro
@@ -243,6 +249,7 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 
 - [Neutron alternate firmware](https://github.com/mrf-r/Neutron) - Replacement firmware with poly LFO, hard sync and waveshaping. Abandoned.
 - [RD-6 Scatter](https://github.com/tracelistener/rd6-scatter) - RD-6 firmware with live Roll, Ratchet, Slice and Cut effects and playback directions, with a browser updater. Experimental.
+- [DSP1000P 2.0](https://github.com/jonnosan/jtx-undocumented-midi-details/blob/main/dsp1000p/firmware-2.0.md) - Custom firmware that adds MIDI-clock tempo sync, synced delays and LFOs, freeze, tap tempo and a SysEx monitor (remote panel) to the stock program; burned to a new EPROM from a patch of your own chip, with reverse-engineering notes.
 - [ConfiguratorModelD](https://github.com/masc4ii/ConfiguratorModelD) - Change the Model D's hidden settings.
 
 ## Casio
@@ -371,6 +378,10 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 - [Synfact](https://synfact.app) (external) - Builds custom firmware and mods for the Syntakt from your own stock OS file.
 - [syntakt-firmware-workbench](https://github.com/Bezronczek/syntakt-firmware-workbench) - Put your own waveforms into SY CHORD.
 - [sympakt](https://github.com/sinedied/sympakt) - Browser sample manager.
+
+## E-mu
+
+- [EOS 4.63](https://github.com/jonnosan/jtx-undocumented-midi-details/blob/main/e6400/eos-4.63.md) - Patched Classic EOS for the E6400 and its Classic siblings, adding a SysEx monitor (peek, poke, call), command hooks and reserved RAM for your own uploaded routines; applied as a patch to your own 4.62 OS image, with reverse-engineering notes. Tested on the E6400 only.
 
 ## Erica Synths
 
