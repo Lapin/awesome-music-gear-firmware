@@ -64,6 +64,7 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
   - [Volca](#volca)
 - [M-VAVE](#m-vave)
   - [FM-1](#fm-1)
+  - [Black Box](#blackbox)
   - [Pocket AMP](#pocket-amp)
   - [SMK-37](#smk-37)
 - [Make Noise](#make-noise)
@@ -455,6 +456,10 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 - [fm1-custom-fw](https://github.com/aroum/fm1-custom-fw) - SysEx docs and a flasher.
 - [fm1-browser-simulator](https://github.com/jakehandy/fm1-browser-simulator) - Run any FM-1 firmware built as an .rfm1 file in the browser, with the screen, sound, keys, encoders and lights.
 - [FM1VST](https://github.com/Quixotic7/FM1VST) - Mac VST3, AU and standalone app that runs ChoralRoot, Felucca and Melodee from their own source, with the FM-1 panel as its editor.
+
+### Black Box
+
+- [COMPUTE](https://github.com/alexknip-volgastimme/compute-blackbox) - Modular low-latency DSP firmware with hot-loadable native effects (LLFX), adaptive DMA buffering, performance scenes and a browser-based editor.
 
 ### Pocket AMP
 
