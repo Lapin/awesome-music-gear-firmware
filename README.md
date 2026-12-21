@@ -731,8 +731,8 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 
 ### S-4
 
-- [https://alibros.github.io/s4-switchyard/] Plug-ins for the Torso S4
-- [https://slywriter.net/s4tools/] s4tools - Play Torso S4 live from PC, build projects, manage plugins
+- [https://alibros.github.io/s4-switchyard/] (external) - Plug-ins for the Torso S4
+- [https://slywriter.net/s4tools/] (external) - s4tools: play Torso S4 live from PC, build projects, manage plugins
 
 ## Yamaha
 
