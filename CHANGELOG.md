@@ -8,6 +8,7 @@ Every entry added, removed, moved or reworded in the list, newest first. This fi
 
 - [OpenLab](https://github.com/akumanara/openlab-minilab3) - Replacement firmware with scale lock, one-finger chords and an arpeggiator. Hardware revision A only. (Arturia > MiniLab 3)
 - [The MiniLab Hub](https://github.com/vmax/theminilabhub) - Browser emulator that runs MiniLab 3 firmware images unmodified, with a catalog of firmwares to try and install. Hardware revision A only. (Arturia > MiniLab 3)
+- [Modwerk Web Builder](https://modwerk.app) (external) - Browser builder that adds community modules to your own stock firmware. Octatrack, Digitakt, Digitakt II, Digitone, Analog Rytm, Analog Four and Model:Cycles. (Elektron)
 - [COMPUTE](https://github.com/alexknip-volgastimme/compute-blackbox) - Modular low-latency DSP firmware with hot-loadable native effects (LLFX), adaptive DMA buffering, performance scenes and a browser-based editor. (M-VAVE > Black Box)
 
 ## 2026-12-07

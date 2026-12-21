@@ -9,6 +9,7 @@ Added on 2026-12-21:
 
 - [OpenLab](https://github.com/akumanara/openlab-minilab3) - [Arturia › MiniLab 3](#minilab-3)
 - [The MiniLab Hub](https://github.com/vmax/theminilabhub) - [Arturia › MiniLab 3](#minilab-3)
+- [Modwerk Web Builder](https://modwerk.app) - [Elektron](#elektron)
 - [COMPUTE](https://github.com/alexknip-volgastimme/compute-blackbox) - [M-VAVE › Black Box](#blackbox)
 
 Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
