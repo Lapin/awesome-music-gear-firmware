@@ -6,15 +6,17 @@ Every entry added, removed, moved or reworded in the list, newest first. This fi
 
 ### Added
 
-- [SR-18 V2.07](https://github.com/jonnosan/jtx-undocumented-midi-details/blob/main/sr18/firmware-v2.07.md) - Unofficial firmware that adds a SysEx monitor (ping, peek, poke, call) to the stock V1.02 app, enabling reads of the whole device and reflash over MIDI; applied as a patch to your own image, with reverse-engineering notes. Tested on the SR-18; believed to work on the Akai XR20 but not yet tested. (Alesis)
+- [SR-18 V2.07](https://github.com/jonnosan/jtx-undocumented-midi-details/blob/main/sr18/firmware-v2.07.md) - Patch for your own V1.02 image that adds a SysEx monitor, so the whole unit can be read and reflashed over MIDI. Maybe also the Akai XR20, untested. (Alesis)
 - [OpenLab](https://github.com/akumanara/openlab-minilab3) - Replacement firmware with scale lock, one-finger chords and an arpeggiator. Hardware revision A only. (Arturia > MiniLab 3)
 - [The MiniLab Hub](https://github.com/vmax/theminilabhub) - Browser emulator that runs MiniLab 3 firmware images unmodified, with a catalog of firmwares to try and install. Hardware revision A only. (Arturia > MiniLab 3)
-- [DSP1000P 2.0](https://github.com/jonnosan/jtx-undocumented-midi-details/blob/main/dsp1000p/firmware-2.0.md) - Custom firmware that adds MIDI-clock tempo sync, synced delays and LFOs, freeze, tap tempo and a SysEx monitor (remote panel) to the stock program; burned to a new EPROM from a patch of your own chip, with reverse-engineering notes. (Behringer)
+- [DSP1000P 2.0](https://github.com/jonnosan/jtx-undocumented-midi-details/blob/main/dsp1000p/firmware-2.0.md) - Adds MIDI clock sync, synced delays and LFOs, freeze, tap tempo and a SysEx monitor, burned to a new EPROM from a patch of your own chip. (Behringer)
 - [Modwerk Web Builder](https://modwerk.app) (external) - Browser builder that adds community modules to your own stock firmware. Octatrack, Digitakt, Digitakt II, Digitone, Analog Rytm, Analog Four and Model:Cycles. (Elektron)
-- [EOS 4.63](https://github.com/jonnosan/jtx-undocumented-midi-details/blob/main/e6400/eos-4.63.md) - Patched Classic EOS for the E6400 and its Classic siblings, adding a SysEx monitor (peek, poke, call), command hooks and reserved RAM for your own uploaded routines; applied as a patch to your own 4.62 OS image, with reverse-engineering notes. Tested on the E6400 only. (E-mu)
-- [TATER for SLOOP 2.8.5](https://github.com/davydegravy/tater-sloop2) - Guides players from their first drum pattern to a complete song in 30 interactive lessons in English and French. (M-VAVE > FM-1)
-- [TATER for CoralFlower 8.0.1](https://github.com/davydegravy/tater-coralflower-8.0.1-fm1) - Teaches chord playing on the FM-1 with 30 interactive CoralFlower Basics lessons in English and French. (M-VAVE > FM-1)
-- [COMPUTE](https://github.com/alexknip-volgastimme/compute-blackbox) - Modular low-latency DSP firmware with hot-loadable native effects (LLFX), adaptive DMA buffering, performance scenes and a browser-based editor. (M-VAVE > Black Box)
+- [EOS 4.63](https://github.com/jonnosan/jtx-undocumented-midi-details/blob/main/e6400/eos-4.63.md) - Patch for your own EOS 4.62 that adds a SysEx monitor, command hooks and room for your own routines. Classic EOS samplers, tested on the E6400 only. (E-mu)
+- [COMPUTE](https://github.com/alexknip-volgastimme/compute-blackbox) - Modular low-latency effects firmware: install only the effects you need, with scenes and a browser editor. (M-VAVE > Black Box)
+- [TATER for SLOOP 2.8.5](https://github.com/davydegravy/tater-sloop2) - SLOOP with 30 built-in interactive lessons, from a first drum pattern to a whole song, in English and French. (M-VAVE > FM-1)
+- [TATER for CoralFlower 8.0.1](https://github.com/davydegravy/tater-coralflower-8.0.1-fm1) - CoralFlower with 30 built-in interactive lessons on playing chords, in English and French. (M-VAVE > FM-1)
+- [Simurgh](https://github.com/du-song/fm1-simurgh) - Bird-call instrument: recorded calls over slowly turning drones, or up to six birds answering each other. (M-VAVE > FM-1)
+- [zoon](https://github.com/sinedied/zoon) - Browser app that installs new synth, drum and effect engines next to the official firmware, with backups, a sample editor and an engine SDK. (Teenage Engineering > OP-Z)
 
 ## 2026-12-07
 

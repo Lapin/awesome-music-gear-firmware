@@ -13,9 +13,11 @@ Added on 2026-12-21:
 - [DSP1000P 2.0](https://github.com/jonnosan/jtx-undocumented-midi-details/blob/main/dsp1000p/firmware-2.0.md) - [Behringer](#behringer)
 - [Modwerk Web Builder](https://modwerk.app) - [Elektron](#elektron)
 - [EOS 4.63](https://github.com/jonnosan/jtx-undocumented-midi-details/blob/main/e6400/eos-4.63.md) - [E-mu](#e-mu)
+- [COMPUTE](https://github.com/alexknip-volgastimme/compute-blackbox) - [M-VAVE › Black Box](#black-box)
 - [TATER for SLOOP 2.8.5](https://github.com/davydegravy/tater-sloop2) - [M-VAVE › FM-1](#fm-1)
 - [TATER for CoralFlower 8.0.1](https://github.com/davydegravy/tater-coralflower-8.0.1-fm1) - [M-VAVE › FM-1](#fm-1)
-- [COMPUTE](https://github.com/alexknip-volgastimme/compute-blackbox) - [M-VAVE › Black Box](#blackbox)
+- [Simurgh](https://github.com/du-song/fm1-simurgh) - [M-VAVE › FM-1](#fm-1)
+- [zoon](https://github.com/sinedied/zoon) - [Teenage Engineering › OP-Z](#op-z)
 
 Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 <!-- latest-additions:end -->
@@ -65,8 +67,8 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
   - [SQ-64](#sq-64)
   - [Volca](#volca)
 - [M-VAVE](#m-vave)
+  - [Black Box](#black-box)
   - [FM-1](#fm-1)
-  - [Black Box](#blackbox)
   - [Pocket AMP](#pocket-amp)
   - [SMK-37](#smk-37)
 - [Make Noise](#make-noise)
@@ -214,7 +216,7 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 
 ## Alesis
 
-- [SR-18 V2.07](https://github.com/jonnosan/jtx-undocumented-midi-details/blob/main/sr18/firmware-v2.07.md) - Unofficial firmware that adds a SysEx monitor (ping, peek, poke, call) to the stock V1.02 app, enabling reads of the whole device and reflash over MIDI; applied as a patch to your own image, with reverse-engineering notes. Tested on the SR-18; believed to work on the Akai XR20 but not yet tested.
+- [SR-18 V2.07](https://github.com/jonnosan/jtx-undocumented-midi-details/blob/main/sr18/firmware-v2.07.md) - Patch for your own V1.02 image that adds a SysEx monitor, so the whole unit can be read and reflashed over MIDI. Maybe also the Akai XR20, untested.
 
 ## Arturia
 
@@ -255,7 +257,7 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 
 - [Neutron alternate firmware](https://github.com/mrf-r/Neutron) - Replacement firmware with poly LFO, hard sync and waveshaping. Abandoned.
 - [RD-6 Scatter](https://github.com/tracelistener/rd6-scatter) - RD-6 firmware with live Roll, Ratchet, Slice and Cut effects and playback directions, with a browser updater. Experimental.
-- [DSP1000P 2.0](https://github.com/jonnosan/jtx-undocumented-midi-details/blob/main/dsp1000p/firmware-2.0.md) - Custom firmware that adds MIDI-clock tempo sync, synced delays and LFOs, freeze, tap tempo and a SysEx monitor (remote panel) to the stock program; burned to a new EPROM from a patch of your own chip, with reverse-engineering notes.
+- [DSP1000P 2.0](https://github.com/jonnosan/jtx-undocumented-midi-details/blob/main/dsp1000p/firmware-2.0.md) - Adds MIDI clock sync, synced delays and LFOs, freeze, tap tempo and a SysEx monitor, burned to a new EPROM from a patch of your own chip.
 - [ConfiguratorModelD](https://github.com/masc4ii/ConfiguratorModelD) - Change the Model D's hidden settings.
 
 ## Casio
@@ -388,7 +390,7 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 
 ## E-mu
 
-- [EOS 4.63](https://github.com/jonnosan/jtx-undocumented-midi-details/blob/main/e6400/eos-4.63.md) - Patched Classic EOS for the E6400 and its Classic siblings, adding a SysEx monitor (peek, poke, call), command hooks and reserved RAM for your own uploaded routines; applied as a patch to your own 4.62 OS image, with reverse-engineering notes. Tested on the E6400 only.
+- [EOS 4.63](https://github.com/jonnosan/jtx-undocumented-midi-details/blob/main/e6400/eos-4.63.md) - Patch for your own EOS 4.62 that adds a SysEx monitor, command hooks and room for your own routines. Classic EOS samplers, tested on the E6400 only.
 
 ## Erica Synths
 
@@ -434,6 +436,10 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 
 - [M-Flasher](https://github.com/jvitkauskas/m-flasher) - Desktop app to back up, restore and install firmware and m-bootloader over USB, even when the firmware is broken. FM-1 (and Fame MiniFM) and SMK-37 Pro/Elite.
 
+### Black Box
+
+- [COMPUTE](https://github.com/alexknip-volgastimme/compute-blackbox) - Modular low-latency effects firmware: install only the effects you need, with scenes and a browser editor.
+
 ### FM-1
 
 - [FM-1 firmware catalog](https://fm1-editor.com/firmware/) (external) - Catalog of custom FM-1 firmwares, with installers and emulators.
@@ -469,16 +475,13 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 - [fm1-base](https://github.com/charlesvestal/fm1-base) - Framework and template for new firmwares, with Bluetooth MIDI, WiFi, USB audio, a host simulator and a browser emulator. Beta.
 - [RemoteFM1](https://github.com/Quixotic7/RemoteFM1) - Turns the FM-1 into a panel for firmwares that run on a computer, phone or browser, so you can switch firmwares without reflashing.
 - [Big Beat Studio Telegram 101](https://github.com/TexasRADIO/telegram-101-fm1-firmware) - 101-style lead, acid bass and an 808 drum machine, played together in Band arrangements, with knob-motion recording and a browser installer.
-- [TATER for SLOOP 2.8.5](https://github.com/davydegravy/tater-sloop2) - Guides players from their first drum pattern to a complete song in 30 interactive lessons in English and French.
-- [TATER for CoralFlower 8.0.1](https://github.com/davydegravy/tater-coralflower-8.0.1-fm1) - Teaches chord playing on the FM-1 with 30 interactive CoralFlower Basics lessons in English and French.
+- [TATER for SLOOP 2.8.5](https://github.com/davydegravy/tater-sloop2) - SLOOP with 30 built-in interactive lessons, from a first drum pattern to a whole song, in English and French.
+- [TATER for CoralFlower 8.0.1](https://github.com/davydegravy/tater-coralflower-8.0.1-fm1) - CoralFlower with 30 built-in interactive lessons on playing chords, in English and French.
+- [Simurgh](https://github.com/du-song/fm1-simurgh) - Bird-call instrument: recorded calls over slowly turning drones, or up to six birds answering each other.
 - [fm1-firmware-patcher](https://github.com/czietz/fm1-firmware-patcher) - Patch the stock firmware.
 - [fm1-custom-fw](https://github.com/aroum/fm1-custom-fw) - SysEx docs and a flasher.
 - [fm1-browser-simulator](https://github.com/jakehandy/fm1-browser-simulator) - Run any FM-1 firmware built as an .rfm1 file in the browser, with the screen, sound, keys, encoders and lights.
 - [FM1VST](https://github.com/Quixotic7/FM1VST) - Mac VST3, AU and standalone app that runs ChoralRoot, Felucca and Melodee from their own source, with the FM-1 panel as its editor.
-
-### Black Box
-
-- [COMPUTE](https://github.com/alexknip-volgastimme/compute-blackbox) - Modular low-latency DSP firmware with hot-loadable native effects (LLFX), adaptive DMA buffering, performance scenes and a browser-based editor.
 
 ### Pocket AMP
 
@@ -697,6 +700,7 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 ### OP-Z
 
 - [OP-FREE](https://github.com/mutlisensor/op-free) - Community synth and effect engines installed over USB as user plugs, with an SDK, a simulator and firmware research notes.
+- [zoon](https://github.com/sinedied/zoon) - Browser app that installs new synth, drum and effect engines next to the official firmware, with backups, a sample editor and an engine SDK.
 - [libopz](https://github.com/patriciogonzalezvivo/libopz) - Parse projects and talk to the OP-Z.
 - [underbridge](https://github.com/BKLronin/underbridge) - Export patterns as per-track audio.
 - [OP_Manager](https://github.com/adwuard/OP_Manager) - Raspberry Pi backup tool. Also OP-1.
