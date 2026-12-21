@@ -106,6 +106,8 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
   - [Pocket Operators](#pocket-operators)
   - [SP-1 Stem Player](#sp-1-stem-player)
 - [Torso](#torso)
+  - [T-1](#t-1)
+  - [S-4](#s-4)
 - [Yamaha](#yamaha)
 - [Zoom](#zoom)
   - [LiveTrak L6](#livetrak-l6)
@@ -723,7 +725,14 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 
 ## Torso
 
+### T-1
+
 - [t1-backup-file-format](https://github.com/pizboese/t1-backup-file-format) - T-1 backup format, with MIDI export and import.
+
+### S-4
+
+- [https://alibros.github.io/s4-switchyard/] Plug-ins for the Torso S4
+- [https://slywriter.net/s4tools/] s4tools - Play Torso S4 live from PC, build projects, manage plugins
 
 ## Yamaha
 
