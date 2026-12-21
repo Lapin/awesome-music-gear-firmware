@@ -5,18 +5,11 @@ A curated list of custom firmware for music gear, plus software mods, tools and 
 ## Latest additions
 
 <!-- latest-additions:start -->
-Added on 2026-12-07:
+Added on 2026-12-21:
 
-- [az0x-open-source](https://github.com/inmusic-software/az0x-open-source) - [Akai › MPC Live, One, X, Key and Force](#mpc-live-one-x-key-and-force)
-- [Multitone](https://github.com/w0ts/multitone) - [Elektron › Digitone II](#digitone-ii)
-- [morphagene-mods](https://github.com/briskcat/morphagene-mods) - [Make Noise](#make-noise)
-- [morphagene-patcher](https://github.com/vwal/morphagene-patcher) - [Make Noise](#make-noise)
-- [tr8-re](https://github.com/yo1frenchtoast/tr8-re) - [Roland › TR-8](#tr-8)
-- [tr8-samples](https://github.com/andrdobr666/tr8-samples) - [Roland › TR-8](#tr-8)
-- [Enaga](https://github.com/seawaffle/enaga) - [Sonicware](#sonicware)
-- [STRATA](https://github.com/Devko/STRATA) - [Sonicware](#sonicware)
-- [cydrums-multitrack](https://github.com/victorvillena/cydrums-multitrack) - [Sonicware](#sonicware)
-- [smpltrek-re](https://github.com/seawaffle/smpltrek-re) - [Sonicware](#sonicware)
+- [OpenLab](https://github.com/akumanara/openlab-minilab3) - [Arturia › MiniLab 3](#minilab-3)
+- [The MiniLab Hub](https://github.com/vmax/theminilabhub) - [Arturia › MiniLab 3](#minilab-3)
+- [COMPUTE](https://github.com/alexknip-volgastimme/compute-blackbox) - [M-VAVE › Black Box](#blackbox)
 
 Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 <!-- latest-additions:end -->

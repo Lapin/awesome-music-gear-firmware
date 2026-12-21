@@ -2,6 +2,14 @@
 
 Every entry added, removed, moved or reworded in the list, newest first. This file is generated from the history of `README.md`, so don't edit it by hand.
 
+## 2026-12-21
+
+### Added
+
+- [OpenLab](https://github.com/akumanara/openlab-minilab3) - Replacement firmware with scale lock, one-finger chords and an arpeggiator. Hardware revision A only. (Arturia > MiniLab 3)
+- [The MiniLab Hub](https://github.com/vmax/theminilabhub) - Browser emulator that runs MiniLab 3 firmware images unmodified, with a catalog of firmwares to try and install. Hardware revision A only. (Arturia > MiniLab 3)
+- [COMPUTE](https://github.com/alexknip-volgastimme/compute-blackbox) - Modular low-latency DSP firmware with hot-loadable native effects (LLFX), adaptive DMA buffering, performance scenes and a browser-based editor. (M-VAVE > Black Box)
+
 ## 2026-12-07
 
 ### Added
