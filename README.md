@@ -258,6 +258,7 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 - [Neutron alternate firmware](https://github.com/mrf-r/Neutron) - Replacement firmware with poly LFO, hard sync and waveshaping. Abandoned.
 - [RD-6 Scatter](https://github.com/tracelistener/rd6-scatter) - RD-6 firmware with live Roll, Ratchet, Slice and Cut effects and playback directions, with a browser updater. Experimental.
 - [DSP1000P 2.0](https://github.com/jonnosan/jtx-undocumented-midi-details/blob/main/dsp1000p/firmware-2.0.md) - Adds MIDI clock sync, synced delays and LFOs, freeze, tap tempo and a SysEx monitor, burned to a new EPROM from a patch of your own chip.
+- [virtualizer-303](https://github.com/jonnosan/virtualizer-303) - Replacement firmware that turns the DSP1000P into a bass synth with 606 and 808 style drums, a sequencer and a filter for its input, burned to a new EPROM, with a browser editor and demo.
 - [ConfiguratorModelD](https://github.com/masc4ii/ConfiguratorModelD) - Change the Model D's hidden settings.
 
 ## Casio
