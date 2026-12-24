@@ -106,6 +106,7 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
   - [Pocket Operators](#pocket-operators)
   - [SP-1 Stem Player](#sp-1-stem-player)
 - [Torso](#torso)
+- [Valeton](#valeton)
 - [Yamaha](#yamaha)
 - [Zoom](#zoom)
   - [LiveTrak L6](#livetrak-l6)
@@ -724,6 +725,12 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 ## Torso
 
 - [t1-backup-file-format](https://github.com/pizboese/t1-backup-file-format) - T-1 backup format, with MIDI export and import.
+
+## Valeton
+
+- [OpenGP5](https://github.com/OpenGP5/OpenGP5) - Open firmware platform with drivers, build tools and a C API, a NAM loader and a browser flasher. GP-5.
+- [Frost](https://github.com/freelender/frost-gp5) - Multi-effects firmware with a nine-slot chain, NAM captures, cabinet IRs, setlists and a browser editor. GP-5.
+- [PedalCue](https://github.com/asmodeliy/pedalcue) - Android app that loads a preset for each song part, with a patch on Frost that shows song names on the pedal. GP-5.
 
 ## Yamaha
 
