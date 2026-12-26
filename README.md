@@ -42,6 +42,7 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
   - [MicroBrute and MiniBrute](#microbrute-and-minibrute)
   - [MicroFreak and MiniFreak](#microfreak-and-minifreak)
   - [MiniLab 3](#minilab-3)
+- [Audota](#audota)
 - [Behringer](#behringer)
 - [Casio](#casio)
 - [Critter & Guitari](#critter--guitari)
@@ -79,6 +80,7 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 - [Novation](#novation)
   - [Circuit](#circuit)
   - [Circuit Tracks](#circuit-tracks)
+  - [Drum Station](#drum-station)
   - [Launchpad](#launchpad)
 - [Polyend](#polyend)
   - [Play](#play)
@@ -216,7 +218,7 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 
 ## Alesis
 
-- [SR-18 V2.07](https://github.com/jonnosan/jtx-undocumented-midi-details/blob/main/sr18/firmware-v2.07.md) - Patch for your own V1.02 image that adds a SysEx monitor, so the whole unit can be read and reflashed over MIDI. Maybe also the Akai XR20, untested.
+- [SR-18 V2.07](https://github.com/jonnosan/sr18-librarian) - Patch for your own V1.02 image that adds a SysEx monitor, with a browser installer, live panel, sound ROM backup and sample loading over MIDI. Maybe also the Akai XR20, untested.
 
 ## Arturia
 
@@ -252,6 +254,10 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 
 - [OpenLab](https://github.com/akumanara/openlab-minilab3) - Replacement firmware with scale lock, one-finger chords and an arpeggiator. Hardware revision A only.
 - [The MiniLab Hub](https://github.com/vmax/theminilabhub) - Browser emulator that runs MiniLab 3 firmware images unmodified, with a catalog of firmwares to try and install. Hardware revision A only.
+
+## Audota
+
+- [AVE-100 MIDI++](https://github.com/jonnosan/ave100-midiplusplus) - Patch for the AVE-100's V1.2.0 firmware that adds a USB-MIDI mode: panel control by CC, voice and harmony from MIDI notes, and a looper and echo that follow MIDI clock, with a browser installer.
 
 ## Behringer
 
@@ -547,6 +553,10 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 - [CIRCUITS-HACKS-RC](https://github.com/Ghillermo/CIRCUITS-HACKS-RC) - Firmware patches, tools and emulator.
 - [ctpatch](https://github.com/martin-stone/ctpatch) - Read and write patches in Python.
 - [CircuitTracksReverseEngineering](https://github.com/userx14/CircuitTracksReverseEngineering) - Teardown, debug header and firmware analysis.
+
+### Drum Station
+
+- [Drum Station 1.4](https://github.com/jonnosan/dstatdsp) - Patch for your own 1.2 or 1.3 chip that adds a SysEx monitor, burned to a new EPROM, with a browser editor that works the panel and loads new programs into the sound chip.
 
 ### Launchpad
 
