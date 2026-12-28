@@ -111,6 +111,7 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
   - [LiveTrak L6](#livetrak-l6)
   - [MultiStomp](#multistomp)
 - [1010music](#1010music)
+- [Reference](#reference)
 - [Communities](#communities)
 - [Related lists](#related-lists)
 
@@ -754,6 +755,10 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 - [bitbox-micro-fw-patch](https://github.com/modularpatcher/bitbox-micro-fw-patch) - Patcher that extends MIDI and adds new features to the Bitbox Micro.
 - [Bitbox MkII browser patcher](https://github.com/vwal/bitbox-mkii-patcher) - Browser patcher that adds workflow features to the Bitbox MkII.
 - [bitboxctl](https://github.com/Preskton/bitboxctl) - Build Bitbox Micro presets.
+
+## Reference
+
+- [Jamtronix wiki](https://wiki.jamtronix.com) (external) - Firmware notes for vintage synths, drum machines, samplers and effects: CPUs, memory maps, boot and update paths, undocumented SysEx.
 
 ## Communities
 
