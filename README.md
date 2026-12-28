@@ -80,6 +80,7 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
   - [Circuit](#circuit)
   - [Circuit Tracks](#circuit-tracks)
   - [Launchpad](#launchpad)
+  - [X-Station](#x-station)
 - [Polyend](#polyend)
   - [Play](#play)
   - [Tracker](#tracker)
@@ -554,6 +555,10 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 - [lpp-performance-cfw](https://github.com/mat1jaczyyy/lpp-performance-cfw) - Performance custom firmware for the Launchpad Pro.
 - [issho-launchpad-firmware](https://github.com/perkowitz/issho-launchpad-firmware) - Sequencer firmware for the Launchpad Pro.
 - [LP-Firmware-Utility](https://github.com/mat1jaczyyy/LP-Firmware-Utility) - Web tool to update and patch Launchpad firmware, with custom palettes.
+
+### X-Station
+
+- [X-OS](https://github.com/Trancsfict8/Novation-Xstation-X-OS) - Custom synth engine & UI firmware with new oscillators, filter, LFO 3, 3-slot mod matrix.
 
 ## Polyend
 
