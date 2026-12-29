@@ -636,6 +636,7 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 
 - [TR-8S-SysEx](https://github.com/compuphonic/TR-8S-SysEx) - SysEx reverse engineering notes.
 - [tr8s-studio](https://github.com/ideaCompany/tr8s-studio) - Live studio built on that SysEx.
+- [libre-tr8s](https://github.com/marekstodolny/libre-tr8s) - Research and reverse engineering, community mods, fixes, 100% open custom firmware for working with Roland TR-8S.
 
 ## Rossum Electro-Music
 
