@@ -785,6 +785,9 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 - [blackbox-mod](https://github.com/j3threejay/blackbox-mod) - Solo, slicer controls, a ducker and chords for the Blackbox.
 - [PocketRave Blackbox mod](https://github.com/pocketrave/blackbox) - New sequencer features for the original Blackbox.
 - [BlueLex](https://github.com/lexnels/bluelex-bluebox-euro) - CPU meter and a room reverb for the bluebox eurorack edition.
+- [Little Blue](https://github.com/chriisu/little-blue-bluebox) - Insert effects, multiband compression, CV mapping and headphone EQ to eurorack Bluebox.
+- [Cobalt](https://github.com/sbsmnt/bluebox-cobalt-mod) - Midi synth, insert effects and scenes for Bluebox desktop edition.
+- [Tanzanite](https://github.com/sticknobills/bluebox-tanzanite) - Bluebox desktop as a performance-oriented sampling loopstation.
 - [bitbox-micro-fw-patch](https://github.com/modularpatcher/bitbox-micro-fw-patch) - Patcher that extends MIDI and adds new features to the Bitbox Micro.
 - [Bitbox MkII browser patcher](https://github.com/vwal/bitbox-mkii-patcher) - Browser patcher that adds workflow features to the Bitbox MkII.
 - [bitboxctl](https://github.com/Preskton/bitboxctl) - Build Bitbox Micro presets.
