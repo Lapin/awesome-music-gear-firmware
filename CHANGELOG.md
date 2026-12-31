@@ -6,6 +6,7 @@ Every entry added, removed, moved or reworded in the list, newest first. This fi
 
 ### Added
 
+- [virtualizer-303](https://github.com/jonnosan/virtualizer-303) - Replacement firmware that turns the DSP1000P into a bass synth with 606 and 808 style drums, a sequencer and a filter for its input, burned to a new EPROM, with a browser editor and demo. (Behringer)
 - [TRGR8](https://trgr8.gearup.app/) (external) - Firmware that dual-boots with the stock 1.61 and adds sampling, TR-707 and 727 banks, parameter locks, multitrack USB audio and a librarian. Paid. (Roland > TR-8)
 
 ### Moved
