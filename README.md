@@ -7,8 +7,10 @@ A curated list of custom firmware for music gear, plus software mods, tools and 
 <!-- latest-additions:start -->
 Added on 2026-12-31:
 
+- [AVE-100 MIDI++](https://github.com/jonnosan/ave100-midiplusplus) - [Audota](#audota)
 - [virtualizer-303](https://github.com/jonnosan/virtualizer-303) - [Behringer](#behringer)
 - [disk0rd](https://github.com/jonnosan/jtx-disk0rd) - [ISLA](#isla)
+- [Drum Station 1.4](https://github.com/jonnosan/dstatdsp) - [Novation › Drum Station](#drum-station)
 - [TRGR8](https://trgr8.gearup.app/) - [Roland › TR-8](#tr-8)
 
 Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
