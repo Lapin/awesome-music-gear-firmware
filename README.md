@@ -12,6 +12,7 @@ Added on 2026-12-31:
 - [disk0rd](https://github.com/jonnosan/jtx-disk0rd) - [ISLA](#isla)
 - [A-Station OS 3.0.05](https://github.com/jonnosan/astatdsp) - [Novation › A-Station](#a-station)
 - [Drum Station 1.4](https://github.com/jonnosan/dstatdsp) - [Novation › Drum Station](#drum-station)
+- [X-OS](https://github.com/Trancsfict8/Novation-Xstation-X-OS) - [Novation › X-Station](#x-station)
 - [TRGR8](https://trgr8.gearup.app/) - [Roland › TR-8](#tr-8)
 - [Jamtronix wiki](https://wiki.jamtronix.com) - [Reference](#reference)
 
