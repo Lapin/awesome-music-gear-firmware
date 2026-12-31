@@ -73,6 +73,7 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 - [Moog](#moog)
 - [Mutable Instruments](#mutable-instruments)
 - [Novation](#novation)
+  - [A-Station](#a-station)
   - [Circuit](#circuit)
   - [Circuit Tracks](#circuit-tracks)
   - [Drum Station](#drum-station)
@@ -545,6 +546,10 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 - [qiemem/eurorack](https://github.com/qiemem/eurorack) - Extra modes for Stages.
 
 ## Novation
+
+### A-Station
+
+- [A-Station OS 3.0.05](https://github.com/jonnosan/astatdsp) - Patch for your own OS 2.1.02 file that adds a SysEx monitor, with a browser installer, live panel, sound librarian and DSP voices loaded over MIDI.
 
 ### Circuit
 
