@@ -258,6 +258,7 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 - [Neutron alternate firmware](https://github.com/mrf-r/Neutron) - Replacement firmware with poly LFO, hard sync and waveshaping. Abandoned.
 - [RD-6 Scatter](https://github.com/tracelistener/rd6-scatter) - RD-6 firmware with live Roll, Ratchet, Slice and Cut effects and playback directions, with a browser updater. Experimental.
 - [DSP1000P 2.0](https://github.com/jonnosan/jtx-undocumented-midi-details/blob/main/dsp1000p/firmware-2.0.md) - Adds MIDI clock sync, synced delays and LFOs, freeze, tap tempo and a SysEx monitor, burned to a new EPROM from a patch of your own chip.
+- [deqonstruct0r](https://github.com/jonnosan/deqonstruct0r) - Patch for your own DEQ2496 V2 firmware 2.5 file that adds loudness and true-peak meters, a true-peak limiter and mid/side EQ, with a browser installer and live panel.
 - [ConfiguratorModelD](https://github.com/masc4ii/ConfiguratorModelD) - Change the Model D's hidden settings.
 
 ## Casio
