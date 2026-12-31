@@ -52,6 +52,7 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 - [Erica Synths](#erica-synths)
   - [LXR-02](#lxr-02)
 - [Intellijel](#intellijel)
+- [ISLA](#isla)
 - [Korg](#korg)
   - [logue SDK devices](#logue-sdk-devices)
   - [Prophecy](#prophecy)
@@ -396,6 +397,10 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 ## Intellijel
 
 - [Seal Eggs](https://github.com/thisisbribery/SealEggs_v1) - Browser tool that adds reverse, doppler, granular, micro-loop and tone mods to your own Sealegs 1.3.5.0 firmware.
+
+## ISLA
+
+- [disk0rd](https://github.com/jonnosan/jtx-disk0rd) - Patch for the KordBot's KordBot+ firmware that adds SysEx file sending and capture, a live browser panel and about 50 bug fixes, with a browser installer and demo.
 
 ## Korg
 
