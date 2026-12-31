@@ -12,6 +12,7 @@ Every entry added, removed, moved or reworded in the list, newest first. This fi
 - [A-Station OS 3.0.05](https://github.com/jonnosan/astatdsp) - Patch for your own OS 2.1.02 file that adds a SysEx monitor, with a browser installer, live panel, sound librarian and DSP voices loaded over MIDI. (Novation > A-Station)
 - [Drum Station 1.4](https://github.com/jonnosan/dstatdsp) - Patch for your own 1.2 or 1.3 chip that adds a SysEx monitor, burned to a new EPROM, with a browser editor that works the panel and loads new programs into the sound chip. (Novation > Drum Station)
 - [TRGR8](https://trgr8.gearup.app/) (external) - Firmware that dual-boots with the stock 1.61 and adds sampling, TR-707 and 727 banks, parameter locks, multitrack USB audio and a librarian. Paid. (Roland > TR-8)
+- [Jamtronix wiki](https://wiki.jamtronix.com) (external) - Firmware notes for vintage synths, drum machines, samplers and effects: CPUs, memory maps, boot and update paths, undocumented SysEx. (Reference)
 
 ### Moved
 
