@@ -5,19 +5,11 @@ A curated list of custom firmware for music gear, plus software mods, tools and 
 ## Latest additions
 
 <!-- latest-additions:start -->
-Added on 2026-12-21:
+Added on 2026-12-31:
 
-- [SR-18 V2.07](https://github.com/jonnosan/jtx-undocumented-midi-details/blob/main/sr18/firmware-v2.07.md) - [Alesis](#alesis)
-- [OpenLab](https://github.com/akumanara/openlab-minilab3) - [Arturia › MiniLab 3](#minilab-3)
-- [The MiniLab Hub](https://github.com/vmax/theminilabhub) - [Arturia › MiniLab 3](#minilab-3)
-- [DSP1000P 2.0](https://github.com/jonnosan/jtx-undocumented-midi-details/blob/main/dsp1000p/firmware-2.0.md) - [Behringer](#behringer)
-- [Modwerk Web Builder](https://modwerk.app) - [Elektron](#elektron)
-- [EOS 4.63](https://github.com/jonnosan/jtx-undocumented-midi-details/blob/main/e6400/eos-4.63.md) - [E-mu](#e-mu)
-- [COMPUTE](https://github.com/alexknip-volgastimme/compute-blackbox) - [M-VAVE › Black Box](#black-box)
-- [TATER for SLOOP 2.8.5](https://github.com/davydegravy/tater-sloop2) - [M-VAVE › FM-1](#fm-1)
-- [TATER for CoralFlower 8.0.1](https://github.com/davydegravy/tater-coralflower-8.0.1-fm1) - [M-VAVE › FM-1](#fm-1)
-- [Simurgh](https://github.com/du-song/fm1-simurgh) - [M-VAVE › FM-1](#fm-1)
-- [zoon](https://github.com/sinedied/zoon) - [Teenage Engineering › OP-Z](#op-z)
+- [TRGR8](https://trgr8.gearup.app/) - [Roland › TR-8](#tr-8)
+- [gearup.app](https://gearup.app/) - [Roland › TR-8](#tr-8)
+- [tr8-re](https://yo1frenchtoast.github.io/tr8-re/) - [Roland › TR-8](#tr-8)
 
 Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 <!-- latest-additions:end -->
