@@ -8,8 +8,6 @@ A curated list of custom firmware for music gear, plus software mods, tools and 
 Added on 2026-12-31:
 
 - [TRGR8](https://trgr8.gearup.app/) - [Roland › TR-8](#tr-8)
-- [gearup.app](https://gearup.app/) - [Roland › TR-8](#tr-8)
-- [tr8-re](https://yo1frenchtoast.github.io/tr8-re/) - [Roland › TR-8](#tr-8)
 
 Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 <!-- latest-additions:end -->
@@ -85,7 +83,6 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
   - [SP-404MKII](#sp-404mkii)
   - [TR-8](#tr-8)
   - [TR-8S](#tr-8s)
-  - [TR-8](#tr-8)
 - [Rossum Electro-Music](#rossum-electro-music)
   - [SP-1200](#sp-1200)
 - [Sequential](#sequential)
@@ -622,6 +619,7 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 
 ### TR-8
 
+- [TRGR8](https://trgr8.gearup.app/) (external) - Firmware that dual-boots with the stock 1.61 and adds sampling, TR-707 and 727 banks, parameter locks, multitrack USB audio and a librarian. Paid.
 - [tr8-re](https://github.com/yo1frenchtoast/tr8-re) - Reverse engineering and browser patcher for v1.61: motion recording, per-instrument length and bar chain.
 - [tr8-samples](https://github.com/andrdobr666/tr8-samples) - Play your own WAV files as extra or replacement tones. System v1.61.
 
@@ -629,13 +627,6 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 
 - [TR-8S-SysEx](https://github.com/compuphonic/TR-8S-SysEx) - SysEx reverse engineering notes.
 - [tr8s-studio](https://github.com/ideaCompany/tr8s-studio) - Live studio built on that SysEx.
-
-### TR-8
-
-- [TRGR8](https://trgr8.gearup.app/) (external) - Custom firmware for the Roland TR-8: dual boot with stock Roland v1.61, onboard sampling, TR-707/727 banks, parameter locks, multitrack USB audio, and a desktop Librarian.
-- [gearup.app](https://gearup.app/) (external) - The gearup.app platform for Roland TR-8 custom firmware and tools.
-- [tr8-re](https://yo1frenchtoast.github.io/tr8-re/) (external) - Browser-based firmware patcher for the Roland TR-8.
-- [tr8-samples](https://github.com/andrdobr666/tr8-samples) - Play your own WAV files from extra or replacement tones on the Roland TR-8 (system v1.61).
 
 ## Rossum Electro-Music
 

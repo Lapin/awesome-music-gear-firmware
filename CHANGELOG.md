@@ -6,9 +6,7 @@ Every entry added, removed, moved or reworded in the list, newest first. This fi
 
 ### Added
 
-- [TRGR8](https://trgr8.gearup.app/) (external) - Custom firmware for the Roland TR-8: dual boot with stock Roland v1.61, onboard sampling, TR-707/727 banks, parameter locks, multitrack USB audio, and a desktop Librarian. (Roland > TR-8)
-- [gearup.app](https://gearup.app/) (external) - The gearup.app platform for Roland TR-8 custom firmware and tools. (Roland > TR-8)
-- [tr8-re](https://yo1frenchtoast.github.io/tr8-re/) (external) - Browser-based firmware patcher for the Roland TR-8. (Roland > TR-8)
+- [TRGR8](https://trgr8.gearup.app/) (external) - Firmware that dual-boots with the stock 1.61 and adds sampling, TR-707 and 727 banks, parameter locks, multitrack USB audio and a librarian. Paid. (Roland > TR-8)
 
 ## 2026-12-21
 
