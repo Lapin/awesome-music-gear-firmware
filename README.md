@@ -300,6 +300,7 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 - [Elektroid](https://github.com/dagargo/elektroid) - Sample and SysEx manager for most Elektron devices.
 - [Overwitch](https://github.com/dagargo/overwitch) - Multitrack Overbridge audio on Linux.
 - [ghidra-dsp56300](https://github.com/roblg/ghidra-dsp56300) - Ghidra module for the DSP56300 used in several Elektron devices.
+- [Digitakt Mod Index](https://bassimatte.github.io/digitakt-mod-index/) (external) - Searchable catalog of Digitakt and Digitakt II firmware mods, OS compatibility and build-specific test evidence.
 
 ### Analog Rytm
 
