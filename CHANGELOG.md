@@ -8,6 +8,10 @@ Every entry added, removed, moved or reworded in the list, newest first. This fi
 
 - [TRGR8](https://trgr8.gearup.app/) (external) - Firmware that dual-boots with the stock 1.61 and adds sampling, TR-707 and 727 banks, parameter locks, multitrack USB audio and a librarian. Paid. (Roland > TR-8)
 
+### Moved
+
+- [t1-backup-file-format](https://github.com/pizboese/t1-backup-file-format) - T-1 backup format, with MIDI export and import. (from Torso to Torso > T-1)
+
 ## 2026-12-21
 
 ### Added
