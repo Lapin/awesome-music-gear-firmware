@@ -10,6 +10,7 @@ Added on 2026-12-31:
 - [AVE-100 MIDI++](https://github.com/jonnosan/ave100-midiplusplus) - [Audota](#audota)
 - [virtualizer-303](https://github.com/jonnosan/virtualizer-303) - [Behringer](#behringer)
 - [disk0rd](https://github.com/jonnosan/jtx-disk0rd) - [ISLA](#isla)
+- [A-Station OS 3.0.05](https://github.com/jonnosan/astatdsp) - [Novation › A-Station](#a-station)
 - [Drum Station 1.4](https://github.com/jonnosan/dstatdsp) - [Novation › Drum Station](#drum-station)
 - [TRGR8](https://trgr8.gearup.app/) - [Roland › TR-8](#tr-8)
 
