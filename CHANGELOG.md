@@ -8,11 +8,13 @@ Every entry added, removed, moved or reworded in the list, newest first. This fi
 
 - [AVE-100 MIDI++](https://github.com/jonnosan/ave100-midiplusplus) - Patch for the AVE-100's V1.2.0 firmware that adds a USB-MIDI mode: panel control by CC, voice and harmony from MIDI notes, and a looper and echo that follow MIDI clock, with a browser installer. (Audota)
 - [virtualizer-303](https://github.com/jonnosan/virtualizer-303) - Replacement firmware that turns the DSP1000P into a bass synth with 606 and 808 style drums, a sequencer and a filter for its input, burned to a new EPROM, with a browser editor and demo. (Behringer)
+- [Digitakt Mod Index](https://bassimatte.github.io/digitakt-mod-index/) (external) - Searchable catalog of Digitakt and Digitakt II firmware mods, OS compatibility and build-specific test evidence. (Elektron)
 - [disk0rd](https://github.com/jonnosan/jtx-disk0rd) - Patch for the KordBot's KordBot+ firmware that adds SysEx file sending and capture, a live browser panel and about 50 bug fixes, with a browser installer and demo. (ISLA)
 - [A-Station OS 3.0.05](https://github.com/jonnosan/astatdsp) - Patch for your own OS 2.1.02 file that adds a SysEx monitor, with a browser installer, live panel, sound librarian and DSP voices loaded over MIDI. (Novation > A-Station)
 - [Drum Station 1.4](https://github.com/jonnosan/dstatdsp) - Patch for your own 1.2 or 1.3 chip that adds a SysEx monitor, burned to a new EPROM, with a browser editor that works the panel and loads new programs into the sound chip. (Novation > Drum Station)
 - [X-OS](https://github.com/Trancsfict8/Novation-Xstation-X-OS) - Custom synth engine & UI firmware with new oscillators, filter, LFO 3, 3-slot mod matrix. (Novation > X-Station)
 - [TRGR8](https://trgr8.gearup.app/) (external) - Firmware that dual-boots with the stock 1.61 and adds sampling, TR-707 and 727 banks, parameter locks, multitrack USB audio and a librarian. Paid. (Roland > TR-8)
+- [libre-tr8s](https://github.com/marekstodolny/libre-tr8s) - Research and reverse engineering, community mods, fixes, 100% open custom firmware for working with Roland TR-8S. (Roland > TR-8S)
 - [Little Blue](https://github.com/chriisu/little-blue-bluebox) - Insert effects, multiband compression, CV mapping and headphone EQ to eurorack Bluebox. (1010music)
 - [Cobalt](https://github.com/sbsmnt/bluebox-cobalt-mod) - Midi synth, insert effects and scenes for Bluebox desktop edition. (1010music)
 - [Tanzanite](https://github.com/sticknobills/bluebox-tanzanite) - Bluebox desktop as a performance-oriented sampling loopstation. (1010music)

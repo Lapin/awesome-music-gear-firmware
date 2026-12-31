@@ -9,11 +9,13 @@ Added on 2026-12-31:
 
 - [AVE-100 MIDI++](https://github.com/jonnosan/ave100-midiplusplus) - [Audota](#audota)
 - [virtualizer-303](https://github.com/jonnosan/virtualizer-303) - [Behringer](#behringer)
+- [Digitakt Mod Index](https://bassimatte.github.io/digitakt-mod-index/) - [Elektron](#elektron)
 - [disk0rd](https://github.com/jonnosan/jtx-disk0rd) - [ISLA](#isla)
 - [A-Station OS 3.0.05](https://github.com/jonnosan/astatdsp) - [Novation › A-Station](#a-station)
 - [Drum Station 1.4](https://github.com/jonnosan/dstatdsp) - [Novation › Drum Station](#drum-station)
 - [X-OS](https://github.com/Trancsfict8/Novation-Xstation-X-OS) - [Novation › X-Station](#x-station)
 - [TRGR8](https://trgr8.gearup.app/) - [Roland › TR-8](#tr-8)
+- [libre-tr8s](https://github.com/marekstodolny/libre-tr8s) - [Roland › TR-8S](#tr-8s)
 - [Little Blue](https://github.com/chriisu/little-blue-bluebox) - [1010music](#1010music)
 - [Cobalt](https://github.com/sbsmnt/bluebox-cobalt-mod) - [1010music](#1010music)
 - [Tanzanite](https://github.com/sticknobills/bluebox-tanzanite) - [1010music](#1010music)
