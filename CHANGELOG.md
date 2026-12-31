@@ -6,18 +6,24 @@ Every entry added, removed, moved or reworded in the list, newest first. This fi
 
 ### Added
 
-- [AVE-100 MIDI++](https://github.com/jonnosan/ave100-midiplusplus) - Patch for the AVE-100's V1.2.0 firmware that adds a USB-MIDI mode: panel control by CC, voice and harmony from MIDI notes, and a looper and echo that follow MIDI clock, with a browser installer. (Audota)
-- [virtualizer-303](https://github.com/jonnosan/virtualizer-303) - Replacement firmware that turns the DSP1000P into a bass synth with 606 and 808 style drums, a sequencer and a filter for its input, burned to a new EPROM, with a browser editor and demo. (Behringer)
-- [Digitakt Mod Index](https://bassimatte.github.io/digitakt-mod-index/) (external) - Searchable catalog of Digitakt and Digitakt II firmware mods, OS compatibility and build-specific test evidence. (Elektron)
-- [disk0rd](https://github.com/jonnosan/jtx-disk0rd) - Patch for the KordBot's KordBot+ firmware that adds SysEx file sending and capture, a live browser panel and about 50 bug fixes, with a browser installer and demo. (ISLA)
+- [AVE-100 MIDI++](https://github.com/jonnosan/ave100-midiplusplus) - Patch for the V1.2.0 firmware that adds a USB-MIDI mode: panel control by CC, harmony from MIDI notes, and a looper and echo that follow MIDI clock. (Audota)
+- [virtualizer-303](https://github.com/jonnosan/virtualizer-303) - Replacement firmware that turns the DSP1000P into a bass synth with 606 and 808 style drums and a sequencer, burned to a new EPROM, with a browser editor. (Behringer)
+- [deqonstruct0r](https://github.com/jonnosan/deqonstruct0r) - Patch for your own DEQ2496 V2 firmware 2.5 that adds loudness and true-peak meters, a true-peak limiter and mid/side EQ, with a browser installer and live panel. (Behringer)
+- [Digitakt Mod Index](https://bassimatte.github.io/digitakt-mod-index/) (external) - Searchable catalog of Digitakt and Digitakt II mods, with the stock OS each needs and test evidence per build. (Elektron)
+- [disk0rd](https://github.com/jonnosan/jtx-disk0rd) - Patch for the KordBot+ firmware that adds SysEx files on the SD card, a live browser panel and about 50 bug fixes. (ISLA)
 - [A-Station OS 3.0.05](https://github.com/jonnosan/astatdsp) - Patch for your own OS 2.1.02 file that adds a SysEx monitor, with a browser installer, live panel, sound librarian and DSP voices loaded over MIDI. (Novation > A-Station)
 - [Drum Station 1.4](https://github.com/jonnosan/dstatdsp) - Patch for your own 1.2 or 1.3 chip that adds a SysEx monitor, burned to a new EPROM, with a browser editor that works the panel and loads new programs into the sound chip. (Novation > Drum Station)
-- [X-OS](https://github.com/Trancsfict8/Novation-Xstation-X-OS) - Custom synth engine & UI firmware with new oscillators, filter, LFO 3, 3-slot mod matrix. (Novation > X-Station)
+- [X-OS](https://github.com/Trancsfict8/Novation-Xstation-X-OS) - Replacement synth engine and UI built from your own OS 3.0.03: new oscillators and filter, a third LFO and a modulation matrix. (Novation > X-Station)
 - [TRGR8](https://trgr8.gearup.app/) (external) - Firmware that dual-boots with the stock 1.61 and adds sampling, TR-707 and 727 banks, parameter locks, multitrack USB audio and a librarian. Paid. (Roland > TR-8)
-- [libre-tr8s](https://github.com/marekstodolny/libre-tr8s) - Research and reverse engineering, community mods, fixes, 100% open custom firmware for working with Roland TR-8S. (Roland > TR-8S)
-- [Little Blue](https://github.com/chriisu/little-blue-bluebox) - Insert effects, multiband compression, CV mapping and headphone EQ to eurorack Bluebox. (1010music)
-- [Cobalt](https://github.com/sbsmnt/bluebox-cobalt-mod) - Midi synth, insert effects and scenes for Bluebox desktop edition. (1010music)
-- [Tanzanite](https://github.com/sticknobills/bluebox-tanzanite) - Bluebox desktop as a performance-oriented sampling loopstation. (1010music)
+- [libre-tr8s](https://github.com/marekstodolny/libre-tr8s) - Patching tools, bug fixes, mods and a monitor firmware, built from your own copy of the official firmware. (Roland > TR-8S)
+- [S4 Switchyard](https://alibros.github.io/s4-switchyard/) (external) - Free synth, drum machine and effect plug-ins for the experimental USER menu, playable in the browser first. (Torso > S-4)
+- [s4tools](https://slywriter.net/s4tools/) (external) - Browser tools to play the S-4 live from a computer, build projects and manage plug-ins. (Torso > S-4)
+- [OpenGP5](https://github.com/OpenGP5/OpenGP5) - Open firmware platform with drivers, build tools and a C API, a NAM loader and a browser flasher. GP-5. (Valeton)
+- [Frost](https://github.com/freelender/frost-gp5) - Multi-effects firmware with a nine-slot chain, NAM captures, cabinet IRs, setlists and a browser editor. GP-5. (Valeton)
+- [PedalCue](https://github.com/asmodeliy/pedalcue) - Android app that loads a preset for each song part, with a patch on Frost that shows song names on the pedal. GP-5. (Valeton)
+- [Little Blue](https://github.com/chriisu/little-blue-bluebox) - Insert effects, multiband compression, CV mapping and headphone EQ for the bluebox eurorack edition. (1010music)
+- [Cobalt](https://github.com/sbsmnt/bluebox-cobalt-mod) - A synth on every track, insert and spectral effects, a DJ EQ and scenes for the bluebox desktop edition. (1010music)
+- [Tanzanite](https://github.com/sticknobills/bluebox-tanzanite) - Turns the bluebox desktop into a sampling loop station with a 16-pad clip launcher and crossfader scenes. Alpha. (1010music)
 - [Jamtronix wiki](https://wiki.jamtronix.com) (external) - Firmware notes for vintage synths, drum machines, samplers and effects: CPUs, memory maps, boot and update paths, undocumented SysEx. (Reference)
 
 ### Moved

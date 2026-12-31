@@ -9,6 +9,7 @@ Added on 2026-12-31:
 
 - [AVE-100 MIDI++](https://github.com/jonnosan/ave100-midiplusplus) - [Audota](#audota)
 - [virtualizer-303](https://github.com/jonnosan/virtualizer-303) - [Behringer](#behringer)
+- [deqonstruct0r](https://github.com/jonnosan/deqonstruct0r) - [Behringer](#behringer)
 - [Digitakt Mod Index](https://bassimatte.github.io/digitakt-mod-index/) - [Elektron](#elektron)
 - [disk0rd](https://github.com/jonnosan/jtx-disk0rd) - [ISLA](#isla)
 - [A-Station OS 3.0.05](https://github.com/jonnosan/astatdsp) - [Novation › A-Station](#a-station)
@@ -16,6 +17,11 @@ Added on 2026-12-31:
 - [X-OS](https://github.com/Trancsfict8/Novation-Xstation-X-OS) - [Novation › X-Station](#x-station)
 - [TRGR8](https://trgr8.gearup.app/) - [Roland › TR-8](#tr-8)
 - [libre-tr8s](https://github.com/marekstodolny/libre-tr8s) - [Roland › TR-8S](#tr-8s)
+- [S4 Switchyard](https://alibros.github.io/s4-switchyard/) - [Torso › S-4](#s-4)
+- [s4tools](https://slywriter.net/s4tools/) - [Torso › S-4](#s-4)
+- [OpenGP5](https://github.com/OpenGP5/OpenGP5) - [Valeton](#valeton)
+- [Frost](https://github.com/freelender/frost-gp5) - [Valeton](#valeton)
+- [PedalCue](https://github.com/asmodeliy/pedalcue) - [Valeton](#valeton)
 - [Little Blue](https://github.com/chriisu/little-blue-bluebox) - [1010music](#1010music)
 - [Cobalt](https://github.com/sbsmnt/bluebox-cobalt-mod) - [1010music](#1010music)
 - [Tanzanite](https://github.com/sticknobills/bluebox-tanzanite) - [1010music](#1010music)
@@ -113,8 +119,9 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
   - [Pocket Operators](#pocket-operators)
   - [SP-1 Stem Player](#sp-1-stem-player)
 - [Torso](#torso)
-  - [T-1](#t-1)
   - [S-4](#s-4)
+  - [T-1](#t-1)
+- [Valeton](#valeton)
 - [Yamaha](#yamaha)
 - [Zoom](#zoom)
   - [LiveTrak L6](#livetrak-l6)
@@ -265,14 +272,15 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 
 ## Audota
 
-- [AVE-100 MIDI++](https://github.com/jonnosan/ave100-midiplusplus) - Patch for the AVE-100's V1.2.0 firmware that adds a USB-MIDI mode: panel control by CC, voice and harmony from MIDI notes, and a looper and echo that follow MIDI clock, with a browser installer.
+- [AVE-100 MIDI++](https://github.com/jonnosan/ave100-midiplusplus) - Patch for the V1.2.0 firmware that adds a USB-MIDI mode: panel control by CC, harmony from MIDI notes, and a looper and echo that follow MIDI clock.
 
 ## Behringer
 
 - [Neutron alternate firmware](https://github.com/mrf-r/Neutron) - Replacement firmware with poly LFO, hard sync and waveshaping. Abandoned.
 - [RD-6 Scatter](https://github.com/tracelistener/rd6-scatter) - RD-6 firmware with live Roll, Ratchet, Slice and Cut effects and playback directions, with a browser updater. Experimental.
 - [DSP1000P 2.0](https://github.com/jonnosan/jtx-undocumented-midi-details/blob/main/dsp1000p/firmware-2.0.md) - Adds MIDI clock sync, synced delays and LFOs, freeze, tap tempo and a SysEx monitor, burned to a new EPROM from a patch of your own chip.
-- [virtualizer-303](https://github.com/jonnosan/virtualizer-303) - Replacement firmware that turns the DSP1000P into a bass synth with 606 and 808 style drums, a sequencer and a filter for its input, burned to a new EPROM, with a browser editor and demo.
+- [virtualizer-303](https://github.com/jonnosan/virtualizer-303) - Replacement firmware that turns the DSP1000P into a bass synth with 606 and 808 style drums and a sequencer, burned to a new EPROM, with a browser editor.
+- [deqonstruct0r](https://github.com/jonnosan/deqonstruct0r) - Patch for your own DEQ2496 V2 firmware 2.5 that adds loudness and true-peak meters, a true-peak limiter and mid/side EQ, with a browser installer and live panel.
 - [ConfiguratorModelD](https://github.com/masc4ii/ConfiguratorModelD) - Change the Model D's hidden settings.
 
 ## Casio
@@ -298,11 +306,11 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 - [elekloader Mod Shop](https://elekloader.github.io/shop/) (external) - Browser catalog that builds a custom OS from the mods you pick and your own stock OS file.
 - [Modwerk](https://github.com/repeat98/modwerk) - Module SDK and web builder for firmware mods, starting with the Octatrack.
 - [Modwerk Web Builder](https://modwerk.app) (external) - Browser builder that adds community modules to your own stock firmware. Octatrack, Digitakt, Digitakt II, Digitone, Analog Rytm, Analog Four and Model:Cycles.
+- [Digitakt Mod Index](https://bassimatte.github.io/digitakt-mod-index/) (external) - Searchable catalog of Digitakt and Digitakt II mods, with the stock OS each needs and test evidence per build.
 - [elektron-firmware-tool](https://github.com/mischa85/elektron-firmware-tool) - Inspect, verify and rebuild OS .syx containers.
 - [Elektroid](https://github.com/dagargo/elektroid) - Sample and SysEx manager for most Elektron devices.
 - [Overwitch](https://github.com/dagargo/overwitch) - Multitrack Overbridge audio on Linux.
 - [ghidra-dsp56300](https://github.com/roblg/ghidra-dsp56300) - Ghidra module for the DSP56300 used in several Elektron devices.
-- [Digitakt Mod Index](https://bassimatte.github.io/digitakt-mod-index/) (external) - Searchable catalog of Digitakt and Digitakt II firmware mods, OS compatibility and build-specific test evidence.
 
 ### Analog Rytm
 
@@ -421,7 +429,7 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 
 ## ISLA
 
-- [disk0rd](https://github.com/jonnosan/jtx-disk0rd) - Patch for the KordBot's KordBot+ firmware that adds SysEx file sending and capture, a live browser panel and about 50 bug fixes, with a browser installer and demo.
+- [disk0rd](https://github.com/jonnosan/jtx-disk0rd) - Patch for the KordBot+ firmware that adds SysEx files on the SD card, a live browser panel and about 50 bug fixes.
 
 ## Korg
 
@@ -585,7 +593,7 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 
 ### X-Station
 
-- [X-OS](https://github.com/Trancsfict8/Novation-Xstation-X-OS) - Custom synth engine & UI firmware with new oscillators, filter, LFO 3, 3-slot mod matrix.
+- [X-OS](https://github.com/Trancsfict8/Novation-Xstation-X-OS) - Replacement synth engine and UI built from your own OS 3.0.03: new oscillators and filter, a third LFO and a modulation matrix.
 
 ## Polyend
 
@@ -667,9 +675,9 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 
 ### TR-8S
 
+- [libre-tr8s](https://github.com/marekstodolny/libre-tr8s) - Patching tools, bug fixes, mods and a monitor firmware, built from your own copy of the official firmware.
 - [TR-8S-SysEx](https://github.com/compuphonic/TR-8S-SysEx) - SysEx reverse engineering notes.
 - [tr8s-studio](https://github.com/ideaCompany/tr8s-studio) - Live studio built on that SysEx.
-- [libre-tr8s](https://github.com/marekstodolny/libre-tr8s) - Research and reverse engineering, community mods, fixes, 100% open custom firmware for working with Roland TR-8S.
 
 ## Rossum Electro-Music
 
@@ -757,14 +765,20 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 
 ## Torso
 
+### S-4
+
+- [S4 Switchyard](https://alibros.github.io/s4-switchyard/) (external) - Free synth, drum machine and effect plug-ins for the experimental USER menu, playable in the browser first.
+- [s4tools](https://slywriter.net/s4tools/) (external) - Browser tools to play the S-4 live from a computer, build projects and manage plug-ins.
+
 ### T-1
 
 - [t1-backup-file-format](https://github.com/pizboese/t1-backup-file-format) - T-1 backup format, with MIDI export and import.
 
-### S-4
+## Valeton
 
-- [https://alibros.github.io/s4-switchyard/] (external) - Plug-ins for the Torso S4
-- [https://slywriter.net/s4tools/] (external) - s4tools: play Torso S4 live from PC, build projects, manage plugins
+- [OpenGP5](https://github.com/OpenGP5/OpenGP5) - Open firmware platform with drivers, build tools and a C API, a NAM loader and a browser flasher. GP-5.
+- [Frost](https://github.com/freelender/frost-gp5) - Multi-effects firmware with a nine-slot chain, NAM captures, cabinet IRs, setlists and a browser editor. GP-5.
+- [PedalCue](https://github.com/asmodeliy/pedalcue) - Android app that loads a preset for each song part, with a patch on Frost that shows song names on the pedal. GP-5.
 
 ## Yamaha
 
@@ -792,9 +806,9 @@ Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
 - [blackbox-mod](https://github.com/j3threejay/blackbox-mod) - Solo, slicer controls, a ducker and chords for the Blackbox.
 - [PocketRave Blackbox mod](https://github.com/pocketrave/blackbox) - New sequencer features for the original Blackbox.
 - [BlueLex](https://github.com/lexnels/bluelex-bluebox-euro) - CPU meter and a room reverb for the bluebox eurorack edition.
-- [Little Blue](https://github.com/chriisu/little-blue-bluebox) - Insert effects, multiband compression, CV mapping and headphone EQ to eurorack Bluebox.
-- [Cobalt](https://github.com/sbsmnt/bluebox-cobalt-mod) - Midi synth, insert effects and scenes for Bluebox desktop edition.
-- [Tanzanite](https://github.com/sticknobills/bluebox-tanzanite) - Bluebox desktop as a performance-oriented sampling loopstation.
+- [Little Blue](https://github.com/chriisu/little-blue-bluebox) - Insert effects, multiband compression, CV mapping and headphone EQ for the bluebox eurorack edition.
+- [Cobalt](https://github.com/sbsmnt/bluebox-cobalt-mod) - A synth on every track, insert and spectral effects, a DJ EQ and scenes for the bluebox desktop edition.
+- [Tanzanite](https://github.com/sticknobills/bluebox-tanzanite) - Turns the bluebox desktop into a sampling loop station with a 16-pad clip launcher and crossfader scenes. Alpha.
 - [bitbox-micro-fw-patch](https://github.com/modularpatcher/bitbox-micro-fw-patch) - Patcher that extends MIDI and adds new features to the Bitbox Micro.
 - [Bitbox MkII browser patcher](https://github.com/vwal/bitbox-mkii-patcher) - Browser patcher that adds workflow features to the Bitbox MkII.
 - [bitboxctl](https://github.com/Preskton/bitboxctl) - Build Bitbox Micro presets.
