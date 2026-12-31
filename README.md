@@ -14,6 +14,9 @@ Added on 2026-12-31:
 - [Drum Station 1.4](https://github.com/jonnosan/dstatdsp) - [Novation › Drum Station](#drum-station)
 - [X-OS](https://github.com/Trancsfict8/Novation-Xstation-X-OS) - [Novation › X-Station](#x-station)
 - [TRGR8](https://trgr8.gearup.app/) - [Roland › TR-8](#tr-8)
+- [Little Blue](https://github.com/chriisu/little-blue-bluebox) - [1010music](#1010music)
+- [Cobalt](https://github.com/sbsmnt/bluebox-cobalt-mod) - [1010music](#1010music)
+- [Tanzanite](https://github.com/sticknobills/bluebox-tanzanite) - [1010music](#1010music)
 - [Jamtronix wiki](https://wiki.jamtronix.com) - [Reference](#reference)
 
 Every change, by date, is in [CHANGELOG.md](CHANGELOG.md).
